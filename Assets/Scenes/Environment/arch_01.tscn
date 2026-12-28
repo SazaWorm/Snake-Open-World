@@ -1,0 +1,28 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="PackedScene" path="res://Assets/Models/Environment/Props/arch_01.glb" id="model"]
+
+[sub_resource type="BoxShape3D" id="shape0"]
+size = Vector3(0.56000, 1.72000, 0.67000)
+
+[sub_resource type="BoxShape3D" id="shape1"]
+size = Vector3(0.56000, 1.72000, 0.67000)
+
+[sub_resource type="BoxShape3D" id="shape2"]
+size = Vector3(1.85000, 0.65000, 0.67000)
+
+[node name="arch_01" type="StaticBody3D"]
+
+[node name="Model" parent="." instance=ExtResource("model")]
+
+[node name="Collision0" type="CollisionShape3D" parent="."]
+position = Vector3(-0.92000, 0.86000, 0.00000)
+shape = SubResource("shape0")
+
+[node name="Collision1" type="CollisionShape3D" parent="."]
+position = Vector3(0.92000, 0.86000, 0.00000)
+shape = SubResource("shape1")
+
+[node name="Collision2" type="CollisionShape3D" parent="."]
+position = Vector3(0.00000, 2.35000, 0.00000)
+shape = SubResource("shape2")

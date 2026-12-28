@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://Assets/Models/Environment/Props/fallen_log_01.glb" id="model"]
+
+[sub_resource type="BoxShape3D" id="shape0"]
+size = Vector3(2.74084, 0.72297, 0.70439)
+
+[node name="fallen_log_01" type="StaticBody3D"]
+
+[node name="Model" parent="." instance=ExtResource("model")]
+
+[node name="Collision0" type="CollisionShape3D" parent="."]
+position = Vector3(-0.00336, 0.34344, 0.00860)
+shape = SubResource("shape0")

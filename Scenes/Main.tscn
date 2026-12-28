@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://d4ivlcs42tdj5"]
+
+[ext_resource type="Script" uid="uid://djhh4sc1tv0oe" path="res://Scripts/GameManager.gd" id="1_manager"]
+[ext_resource type="PackedScene" path="res://Scenes/World.tscn" id="2_world"]
+[ext_resource type="Script" uid="uid://b2tbv4n27d4e1" path="res://Scripts/CameraController.gd" id="3_camera"]
+[ext_resource type="PackedScene" path="res://Scenes/Snake.tscn" id="4_snake"]
+[ext_resource type="Script" uid="uid://bxaau35bldi3y" path="res://Scripts/FoodSpawner.gd" id="5_food"]
+[ext_resource type="Script" uid="uid://dt15nhxbhxfac" path="res://Scripts/SoundManager.gd" id="6_sound"]
+[ext_resource type="Script" uid="uid://b443v557wprnx" path="res://Scripts/MobManager.gd" id="7_mobs"]
+[ext_resource type="PackedScene" path="res://Scenes/GameUI.tscn" id="8_ui"]
+
+[node name="Main" type="Node3D" unique_id=1959685431]
+process_mode = 3
+script = ExtResource("1_manager")
+
+[node name="World" parent="." unique_id=1635853670 instance=ExtResource("2_world")]
+process_mode = 1
+
+[node name="Snake" parent="." unique_id=1245763222 node_paths=PackedStringArray("decorations") instance=ExtResource("4_snake")]
+process_mode = 1
+decorations = NodePath("../World/Decorations")
+
+[node name="FoodSpawner" type="Node3D" parent="." unique_id=1980732624 node_paths=PackedStringArray("head", "decorations")]
+process_mode = 1
+script = ExtResource("5_food")
+head = NodePath("../Snake/Head")
+decorations = NodePath("../World/Decorations")
+
+[node name="Sound" type="Node" parent="." unique_id=1657012415]
+process_mode = 3
+script = ExtResource("6_sound")
+
+[node name="Mobs" type="Node3D" parent="." unique_id=1923097878 node_paths=PackedStringArray("head", "decorations")]
+process_mode = 1
+script = ExtResource("7_mobs")
+head = NodePath("../Snake/Head")
+decorations = NodePath("../World/Decorations")
+
+[node name="FollowCamera" type="Camera3D" parent="." unique_id=457415096 node_paths=PackedStringArray("target")]
+process_mode = 3
+current = true
+script = ExtResource("3_camera")
+target = NodePath("../Snake/Head")
+
+[node name="GameUI" parent="." unique_id=662521122 instance=ExtResource("8_ui")]
+
+[connection signal="food_collected" from="FoodSpawner" to="." method="_on_food_collected"]
+[connection signal="player_contact" from="Mobs" to="." method="_on_mob_contact"]

@@ -1,0 +1,44 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://Scripts/Terrain.gd" id="1_terrain"]
+[ext_resource type="Script" path="res://Scripts/WorldDecorations.gd" id="2_decor"]
+
+[sub_resource type="ProceduralSkyMaterial" id="SkyMaterial"]
+sky_top_color = Color(0.27, 0.58, 0.88, 1)
+sky_horizon_color = Color(0.72, 0.87, 0.95, 1)
+ground_bottom_color = Color(0.34, 0.51, 0.36, 1)
+
+[sub_resource type="Sky" id="Sky"]
+sky_material = SubResource("SkyMaterial")
+
+[sub_resource type="Environment" id="Environment"]
+background_mode = 2
+sky = SubResource("Sky")
+ambient_light_source = 3
+ambient_light_energy = 0.8
+
+[sub_resource type="StandardMaterial3D" id="GroundMaterial"]
+vertex_color_use_as_albedo = true
+roughness = 0.95
+
+[node name="World" type="Node3D"]
+
+[node name="Environment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-0.9, -0.65, 0)
+light_color = Color(1, 0.94, 0.82, 1)
+light_energy = 1.2
+shadow_enabled = true
+
+[node name="Terrain" type="StaticBody3D" parent="."]
+script = ExtResource("1_terrain")
+
+[node name="Surface" type="MeshInstance3D" parent="Terrain"]
+material_override = SubResource("GroundMaterial")
+
+[node name="Collision" type="CollisionShape3D" parent="Terrain"]
+
+[node name="Decorations" type="Node3D" parent="."]
+script = ExtResource("2_decor")

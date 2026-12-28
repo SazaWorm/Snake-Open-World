@@ -1,0 +1,65 @@
+{
+  "samples": [
+    {
+      "time": "2026-12-23T12:06:40.2294970+06:00",
+      "cpu_one_core_percent": 259.2519281066204,
+      "gpu_device_percent": 10.0
+    },
+    {
+      "time": "2026-12-23T12:06:42.1895698+06:00",
+      "cpu_one_core_percent": 718.2450060018178,
+      "gpu_device_percent": 5.0
+    },
+    {
+      "time": "2026-12-23T12:06:43.2376391+06:00",
+      "cpu_one_core_percent": 392.09000778860707,
+      "gpu_device_percent": 11.0
+    },
+    {
+      "time": "2026-12-23T12:06:44.3104625+06:00",
+      "cpu_one_core_percent": 496.64511419120794,
+      "gpu_device_percent": 12.0
+    },
+    {
+      "time": "2026-12-23T12:06:45.3700976+06:00",
+      "cpu_one_core_percent": 594.2493788663664,
+      "gpu_device_percent": 18.0
+    },
+    {
+      "time": "2026-12-23T12:06:46.4309664+06:00",
+      "cpu_one_core_percent": 431.54488095040597,
+      "gpu_device_percent": 7.0
+    },
+    {
+      "time": "2026-12-23T12:06:47.4750375+06:00",
+      "cpu_one_core_percent": 254.41275024277562,
+      "gpu_device_percent": 42.0
+    },
+    {
+      "time": "2026-12-23T12:06:48.5070174+06:00",
+      "cpu_one_core_percent": 25.739357908036773,
+      "gpu_device_percent": 28.0
+    },
+    {
+      "time": "2026-12-23T12:06:49.5481265+06:00",
+      "cpu_one_core_percent": 31.516869845821155,
+      "gpu_device_percent": 37.0
+    },
+    {
+      "time": "2026-12-23T12:06:50.5919646+06:00",
+      "cpu_one_core_percent": 40.41575029690907,
+      "gpu_device_percent": 39.0
+    },
+    {
+      "time": "2026-12-23T12:06:51.6319713+06:00",
+      "cpu_one_core_percent": 36.057460014440295,
+      "gpu_device_percent": 38.0
+    },
+    {
+      "time": "2026-12-23T12:06:52.6771133+06:00",
+      "cpu_one_core_percent": 28.40523105951153,
+      "gpu_device_percent": 36.0
+    }
+  ],
+  "logical_processors": 12
+}

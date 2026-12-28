@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://Assets/Models/Environment/Trees/oak_02.glb" id="model"]
+
+[sub_resource type="CylinderShape3D" id="shape0"]
+radius = 0.29
+height = 2.8
+
+[node name="oak_02" type="StaticBody3D"]
+
+[node name="Model" parent="." instance=ExtResource("model")]
+
+[node name="Collision0" type="CollisionShape3D" parent="."]
+position = Vector3(0.00000, 1.40000, 0.00000)
+shape = SubResource("shape0")

@@ -1,0 +1,48 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://Scripts/HybridGameManager.gd" id="1"]
+[ext_resource type="PackedScene" path="res://Scenes/World.tscn" id="2"]
+[ext_resource type="Script" path="res://Scripts/CameraController.gd" id="3"]
+[ext_resource type="PackedScene" path="res://Scenes/SnakeHybrid.tscn" id="4"]
+[ext_resource type="Script" path="res://Scripts/FoodSpawner.gd" id="5"]
+[ext_resource type="Script" path="res://Scripts/SoundManager.gd" id="6"]
+[ext_resource type="Script" path="res://Scripts/MobManager.gd" id="7"]
+[ext_resource type="PackedScene" path="res://Scenes/GameUI.tscn" id="8"]
+
+[node name="Main" type="Node3D"]
+process_mode = 3
+script = ExtResource("1")
+
+[node name="World" parent="." instance=ExtResource("2")]
+process_mode = 1
+
+[node name="Snake" parent="." node_paths=PackedStringArray("decorations") instance=ExtResource("4")]
+process_mode = 1
+decorations = NodePath("../World/Decorations")
+
+[node name="FoodSpawner" type="Node3D" parent="." node_paths=PackedStringArray("head", "decorations")]
+process_mode = 1
+script = ExtResource("5")
+head = NodePath("../Snake/Head")
+decorations = NodePath("../World/Decorations")
+
+[node name="Sound" type="Node" parent="."]
+process_mode = 3
+script = ExtResource("6")
+
+[node name="Mobs" type="Node3D" parent="." node_paths=PackedStringArray("head", "decorations")]
+process_mode = 1
+script = ExtResource("7")
+head = NodePath("../Snake/Head")
+decorations = NodePath("../World/Decorations")
+
+[node name="FollowCamera" type="Camera3D" parent="." node_paths=PackedStringArray("target")]
+process_mode = 3
+current = true
+script = ExtResource("3")
+target = NodePath("../Snake/Head")
+
+[node name="GameUI" parent="." instance=ExtResource("8")]
+
+[connection signal="food_collected" from="FoodSpawner" to="." method="_on_food_collected"]
+[connection signal="player_contact" from="Mobs" to="." method="_on_mob_contact"]

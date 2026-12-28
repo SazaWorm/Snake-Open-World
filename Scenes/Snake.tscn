@@ -1,0 +1,86 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://Scripts/SnakeController.gd" id="1_control"]
+[ext_resource type="Script" path="res://Scripts/SnakeBody.gd" id="2_body"]
+
+[sub_resource type="SphereMesh" id="Sphere"]
+radius = 0.5
+height = 1.0
+radial_segments = 24
+rings = 12
+
+[sub_resource type="StandardMaterial3D" id="White"]
+albedo_color = Color(1, 0.96, 0.77, 1)
+roughness = 0.3
+
+[sub_resource type="StandardMaterial3D" id="Dark"]
+albedo_color = Color(0.055, 0.075, 0.09, 1)
+roughness = 0.25
+
+[sub_resource type="StandardMaterial3D" id="TongueColor"]
+albedo_color = Color(0.95, 0.22, 0.31, 1)
+
+[node name="Snake" type="Node3D"]
+script = ExtResource("1_control")
+
+[node name="Body" type="MeshInstance3D" parent="."]
+script = ExtResource("2_body")
+
+[node name="Head" type="Node3D" parent="."]
+
+[node name="Skin" type="MeshInstance3D" parent="Head"]
+mesh = SubResource("Sphere")
+scale = Vector3(0.99, 0.72, 1.12)
+
+[node name="LeftEye" type="MeshInstance3D" parent="Head"]
+position = Vector3(-0.27, 0.19, -0.31)
+scale = Vector3(0.27, 0.29, 0.25)
+mesh = SubResource("Sphere")
+material_override = SubResource("White")
+
+[node name="RightEye" type="MeshInstance3D" parent="Head"]
+position = Vector3(0.27, 0.19, -0.31)
+scale = Vector3(0.27, 0.29, 0.25)
+mesh = SubResource("Sphere")
+material_override = SubResource("White")
+
+[node name="LeftPupil" type="MeshInstance3D" parent="Head"]
+position = Vector3(-0.27, 0.2, -0.416)
+scale = Vector3(0.105, 0.16, 0.075)
+mesh = SubResource("Sphere")
+material_override = SubResource("Dark")
+
+[node name="RightPupil" type="MeshInstance3D" parent="Head"]
+position = Vector3(0.27, 0.2, -0.416)
+scale = Vector3(0.105, 0.16, 0.075)
+mesh = SubResource("Sphere")
+material_override = SubResource("Dark")
+
+[node name="Mouth" type="MeshInstance3D" parent="Head"]
+position = Vector3(0, -0.13, -0.466)
+scale = Vector3(0.46, 0.047, 0.14)
+mesh = SubResource("Sphere")
+material_override = SubResource("Dark")
+
+[node name="Tongue" type="Node3D" parent="Head"]
+position = Vector3(0, -0.14, -0.52)
+
+[node name="Stem" type="MeshInstance3D" parent="Head/Tongue"]
+position = Vector3(0, 0, -0.14)
+scale = Vector3(0.07, 0.045, 0.33)
+mesh = SubResource("Sphere")
+material_override = SubResource("TongueColor")
+
+[node name="ForkLeft" type="MeshInstance3D" parent="Head/Tongue"]
+position = Vector3(-0.048, 0, -0.31)
+rotation = Vector3(0, 0.5, 0)
+scale = Vector3(0.04, 0.035, 0.17)
+mesh = SubResource("Sphere")
+material_override = SubResource("TongueColor")
+
+[node name="ForkRight" type="MeshInstance3D" parent="Head/Tongue"]
+position = Vector3(0.048, 0, -0.31)
+rotation = Vector3(0, -0.5, 0)
+scale = Vector3(0.04, 0.035, 0.17)
+mesh = SubResource("Sphere")
+material_override = SubResource("TongueColor")

@@ -1,0 +1,415 @@
+{
+  "logical_processors": 12,
+  "samples": [
+    {
+      "time": "2026-12-23T12:01:26.7890425+06:00",
+      "cpu_one_core_percent": 156.9608038577808,
+      "gpu_device_percent": 4.0
+    },
+    {
+      "time": "2026-12-23T12:01:28.1424908+06:00",
+      "cpu_one_core_percent": 641.8789694441967,
+      "gpu_device_percent": 2.0
+    },
+    {
+      "time": "2026-12-23T12:01:29.4151060+06:00",
+      "cpu_one_core_percent": 346.2358456821827,
+      "gpu_device_percent": 3.0
+    },
+    {
+      "time": "2026-12-23T12:01:30.4772204+06:00",
+      "cpu_one_core_percent": 285.3976935064622,
+      "gpu_device_percent": 9.0
+    },
+    {
+      "time": "2026-12-23T12:01:31.5349589+06:00",
+      "cpu_one_core_percent": 416.5727162242842,
+      "gpu_device_percent": 13.0
+    },
+    {
+      "time": "2026-12-23T12:01:32.5940013+06:00",
+      "cpu_one_core_percent": 224.25919868741798,
+      "gpu_device_percent": 9.0
+    },
+    {
+      "time": "2026-12-23T12:01:33.6360362+06:00",
+      "cpu_one_core_percent": 197.93003094234177,
+      "gpu_device_percent": 19.0
+    },
+    {
+      "time": "2026-12-23T12:01:34.6757876+06:00",
+      "cpu_one_core_percent": 366.67418769525096,
+      "gpu_device_percent": 14.0
+    },
+    {
+      "time": "2026-12-23T12:01:35.7314526+06:00",
+      "cpu_one_core_percent": 233.8573316345621,
+      "gpu_device_percent": 36.0
+    },
+    {
+      "time": "2026-12-23T12:01:36.7771497+06:00",
+      "cpu_one_core_percent": 50.80343055364694,
+      "gpu_device_percent": 38.0
+    },
+    {
+      "time": "2026-12-23T12:01:37.8193416+06:00",
+      "cpu_one_core_percent": 53.97278562614045,
+      "gpu_device_percent": 38.0
+    },
+    {
+      "time": "2026-12-23T12:01:38.8638569+06:00",
+      "cpu_one_core_percent": 49.365002121079506,
+      "gpu_device_percent": 39.0
+    },
+    {
+      "time": "2026-12-23T12:01:39.9097392+06:00",
+      "cpu_one_core_percent": 35.8548949532849,
+      "gpu_device_percent": 33.0
+    },
+    {
+      "time": "2026-12-23T12:01:40.9466710+06:00",
+      "cpu_one_core_percent": 51.232877610658676,
+      "gpu_device_percent": 43.0
+    },
+    {
+      "time": "2026-12-23T12:01:41.9926991+06:00",
+      "cpu_one_core_percent": 50.78735456533147,
+      "gpu_device_percent": 43.0
+    },
+    {
+      "time": "2026-12-23T12:01:43.0263415+06:00",
+      "cpu_one_core_percent": 61.977430492402405,
+      "gpu_device_percent": 19.0
+    },
+    {
+      "time": "2026-12-23T12:01:44.0673490+06:00",
+      "cpu_one_core_percent": 54.034192837227394,
+      "gpu_device_percent": 19.0
+    },
+    {
+      "time": "2026-12-23T12:01:45.1092521+06:00",
+      "cpu_one_core_percent": 46.48944801104824,
+      "gpu_device_percent": 25.0
+    },
+    {
+      "time": "2026-12-23T12:01:46.1573889+06:00",
+      "cpu_one_core_percent": 49.19443721468419,
+      "gpu_device_percent": 30.0
+    },
+    {
+      "time": "2026-12-23T12:01:47.1972768+06:00",
+      "cpu_one_core_percent": 55.594934800183744,
+      "gpu_device_percent": 29.0
+    },
+    {
+      "time": "2026-12-23T12:01:48.2376120+06:00",
+      "cpu_one_core_percent": 42.053753444082254,
+      "gpu_device_percent": 31.0
+    },
+    {
+      "time": "2026-12-23T12:01:49.2826139+06:00",
+      "cpu_one_core_percent": 37.380314810910875,
+      "gpu_device_percent": 37.0
+    },
+    {
+      "time": "2026-12-23T12:01:50.3211612+06:00",
+      "cpu_one_core_percent": 43.630656013452636,
+      "gpu_device_percent": 28.0
+    },
+    {
+      "time": "2026-12-23T12:01:51.3593844+06:00",
+      "cpu_one_core_percent": 48.15920121993036,
+      "gpu_device_percent": 33.0
+    },
+    {
+      "time": "2026-12-23T12:01:52.4147635+06:00",
+      "cpu_one_core_percent": 53.29838349082335,
+      "gpu_device_percent": 39.0
+    },
+    {
+      "time": "2026-12-23T12:01:53.4485831+06:00",
+      "cpu_one_core_percent": 48.36433745307209,
+      "gpu_device_percent": 29.0
+    },
+    {
+      "time": "2026-12-23T12:01:54.4904424+06:00",
+      "cpu_one_core_percent": 44.991679778641895,
+      "gpu_device_percent": 33.0
+    },
+    {
+      "time": "2026-12-23T12:01:55.5374292+06:00",
+      "cpu_one_core_percent": 40.29420428223164,
+      "gpu_device_percent": 36.0
+    },
+    {
+      "time": "2026-12-23T12:01:56.5934308+06:00",
+      "cpu_one_core_percent": 48.82805101810451,
+      "gpu_device_percent": 34.0
+    },
+    {
+      "time": "2026-12-23T12:01:57.6419297+06:00",
+      "cpu_one_core_percent": 46.19699648707309,
+      "gpu_device_percent": 38.0
+    },
+    {
+      "time": "2026-12-23T12:01:58.6800299+06:00",
+      "cpu_one_core_percent": 58.700980887972094,
+      "gpu_device_percent": 34.0
+    },
+    {
+      "time": "2026-12-23T12:01:59.7138030+06:00",
+      "cpu_one_core_percent": 52.90087350889669,
+      "gpu_device_percent": 33.0
+    },
+    {
+      "time": "2026-12-23T12:02:00.7553398+06:00",
+      "cpu_one_core_percent": 45.00561093952705,
+      "gpu_device_percent": 37.0
+    },
+    {
+      "time": "2026-12-23T12:02:01.7943191+06:00",
+      "cpu_one_core_percent": 48.124154157835484,
+      "gpu_device_percent": 35.0
+    },
+    {
+      "time": "2026-12-23T12:02:02.8354219+06:00",
+      "cpu_one_core_percent": 49.5268094562804,
+      "gpu_device_percent": 34.0
+    },
+    {
+      "time": "2026-12-23T12:02:03.8807632+06:00",
+      "cpu_one_core_percent": 44.84181386500275,
+      "gpu_device_percent": 34.0
+    },
+    {
+      "time": "2026-12-23T12:02:04.9222206+06:00",
+      "cpu_one_core_percent": 51.01024775473293,
+      "gpu_device_percent": 31.0
+    },
+    {
+      "time": "2026-12-23T12:02:05.9662450+06:00",
+      "cpu_one_core_percent": 35.91870075067211,
+      "gpu_device_percent": 34.0
+    },
+    {
+      "time": "2026-12-23T12:02:07.0100453+06:00",
+      "cpu_one_core_percent": 46.40494929920982,
+      "gpu_device_percent": 37.0
+    },
+    {
+      "time": "2026-12-23T12:02:08.0483143+06:00",
+      "cpu_one_core_percent": 46.65216817606997,
+      "gpu_device_percent": 36.0
+    },
+    {
+      "time": "2026-12-23T12:02:09.0943675+06:00",
+      "cpu_one_core_percent": 40.33016676398485,
+      "gpu_device_percent": 36.0
+    },
+    {
+      "time": "2026-12-23T12:02:10.1387821+06:00",
+      "cpu_one_core_percent": 37.40133468069098,
+      "gpu_device_percent": 36.0
+    },
+    {
+      "time": "2026-12-23T12:02:11.1794465+06:00",
+      "cpu_one_core_percent": 40.539005658308284,
+      "gpu_device_percent": 36.0
+    },
+    {
+      "time": "2026-12-23T12:02:12.2195723+06:00",
+      "cpu_one_core_percent": 48.07110832170493,
+      "gpu_device_percent": 37.0
+    },
+    {
+      "time": "2026-12-23T12:02:13.2572856+06:00",
+      "cpu_one_core_percent": 45.17143607969561,
+      "gpu_device_percent": 35.0
+    },
+    {
+      "time": "2026-12-23T12:02:14.2976376+06:00",
+      "cpu_one_core_percent": 49.562551905508904,
+      "gpu_device_percent": 33.0
+    },
+    {
+      "time": "2026-12-23T12:02:15.3357605+06:00",
+      "cpu_one_core_percent": 37.628011095796076,
+      "gpu_device_percent": 36.0
+    },
+    {
+      "time": "2026-12-23T12:02:16.3795995+06:00",
+      "cpu_one_core_percent": 61.372012350563644,
+      "gpu_device_percent": 34.0
+    },
+    {
+      "time": "2026-12-23T12:02:17.4255023+06:00",
+      "cpu_one_core_percent": 50.79343893141887,
+      "gpu_device_percent": 35.0
+    },
+    {
+      "time": "2026-12-23T12:02:18.4624959+06:00",
+      "cpu_one_core_percent": 49.72306482894398,
+      "gpu_device_percent": 33.0
+    },
+    {
+      "time": "2026-12-23T12:02:19.5038818+06:00",
+      "cpu_one_core_percent": 48.01294121612362,
+      "gpu_device_percent": 35.0
+    },
+    {
+      "time": "2026-12-23T12:02:20.5445739+06:00",
+      "cpu_one_core_percent": 42.03933132575908,
+      "gpu_device_percent": 34.0
+    },
+    {
+      "time": "2026-12-23T12:02:21.5845738+06:00",
+      "cpu_one_core_percent": 30.04807981231537,
+      "gpu_device_percent": 34.0
+    },
+    {
+      "time": "2026-12-23T12:02:22.6278433+06:00",
+      "cpu_one_core_percent": 55.414732243202735,
+      "gpu_device_percent": 37.0
+    },
+    {
+      "time": "2026-12-23T12:02:23.6652515+06:00",
+      "cpu_one_core_percent": 33.135462010036164,
+      "gpu_device_percent": 30.0
+    },
+    {
+      "time": "2026-12-23T12:02:24.7020635+06:00",
+      "cpu_one_core_percent": 46.71772703248033,
+      "gpu_device_percent": 36.0
+    },
+    {
+      "time": "2026-12-23T12:02:25.7439268+06:00",
+      "cpu_one_core_percent": 49.49065774751832,
+      "gpu_device_percent": 35.0
+    },
+    {
+      "time": "2026-12-23T12:02:26.7807836+06:00",
+      "cpu_one_core_percent": 40.68787512412514,
+      "gpu_device_percent": 34.0
+    },
+    {
+      "time": "2026-12-23T12:02:27.8272866+06:00",
+      "cpu_one_core_percent": 50.764307412401116,
+      "gpu_device_percent": 38.0
+    },
+    {
+      "time": "2026-12-23T12:02:28.8694467+06:00",
+      "cpu_one_core_percent": 41.98011418782968,
+      "gpu_device_percent": 36.0
+    },
+    {
+      "time": "2026-12-23T12:02:29.9083624+06:00",
+      "cpu_one_core_percent": 46.62312832504119,
+      "gpu_device_percent": 35.0
+    },
+    {
+      "time": "2026-12-23T12:02:30.9482511+06:00",
+      "cpu_one_core_percent": 43.57437483453758,
+      "gpu_device_percent": 37.0
+    },
+    {
+      "time": "2026-12-23T12:02:31.9852749+06:00",
+      "cpu_one_core_percent": 51.22833246450081,
+      "gpu_device_percent": 33.0
+    },
+    {
+      "time": "2026-12-23T12:02:33.0199605+06:00",
+      "cpu_one_core_percent": 45.30361686680476,
+      "gpu_device_percent": 36.0
+    },
+    {
+      "time": "2026-12-23T12:02:34.0589304+06:00",
+      "cpu_one_core_percent": 40.605122439062,
+      "gpu_device_percent": 34.0
+    },
+    {
+      "time": "2026-12-23T12:02:35.1002257+06:00",
+      "cpu_one_core_percent": 46.51658372029529,
+      "gpu_device_percent": 32.0
+    },
+    {
+      "time": "2026-12-23T12:02:36.1372507+06:00",
+      "cpu_one_core_percent": 48.214845350883536,
+      "gpu_device_percent": 34.0
+    },
+    {
+      "time": "2026-12-23T12:02:37.1795052+06:00",
+      "cpu_one_core_percent": 44.97461992248534,
+      "gpu_device_percent": 38.0
+    },
+    {
+      "time": "2026-12-23T12:02:38.2240025+06:00",
+      "cpu_one_core_percent": 44.87804803325006,
+      "gpu_device_percent": 31.0
+    },
+    {
+      "time": "2026-12-23T12:02:39.2679506+06:00",
+      "cpu_one_core_percent": 50.88854512978184,
+      "gpu_device_percent": 36.0
+    },
+    {
+      "time": "2026-12-23T12:02:40.3119283+06:00",
+      "cpu_one_core_percent": 41.9070254086845,
+      "gpu_device_percent": 37.0
+    },
+    {
+      "time": "2026-12-23T12:02:41.3514201+06:00",
+      "cpu_one_core_percent": 54.11298097782012,
+      "gpu_device_percent": 31.0
+    },
+    {
+      "time": "2026-12-23T12:02:42.3967168+06:00",
+      "cpu_one_core_percent": 38.86456352536079,
+      "gpu_device_percent": 36.0
+    },
+    {
+      "time": "2026-12-23T12:02:43.4416766+06:00",
+      "cpu_one_core_percent": 53.82982197018488,
+      "gpu_device_percent": 34.0
+    },
+    {
+      "time": "2026-12-23T12:02:44.4873910+06:00",
+      "cpu_one_core_percent": 40.3432332958215,
+      "gpu_device_percent": 35.0
+    },
+    {
+      "time": "2026-12-23T12:02:45.5248748+06:00",
+      "cpu_one_core_percent": 46.68747598757687,
+      "gpu_device_percent": 38.0
+    },
+    {
+      "time": "2026-12-23T12:02:46.5607051+06:00",
+      "cpu_one_core_percent": 51.28735855670567,
+      "gpu_device_percent": 32.0
+    },
+    {
+      "time": "2026-12-23T12:02:47.5948729+06:00",
+      "cpu_one_core_percent": 49.85893004984297,
+      "gpu_device_percent": 32.0
+    },
+    {
+      "time": "2026-12-23T12:02:48.6384288+06:00",
+      "cpu_one_core_percent": 35.934826299194896,
+      "gpu_device_percent": 34.0
+    },
+    {
+      "time": "2026-12-23T12:02:49.6851415+06:00",
+      "cpu_one_core_percent": 49.26136847293436,
+      "gpu_device_percent": 38.0
+    },
+    {
+      "time": "2026-12-23T12:02:50.7261934+06:00",
+      "cpu_one_core_percent": 42.0248020295626,
+      "gpu_device_percent": 41.0
+    },
+    {
+      "time": "2026-12-23T12:02:51.7666853+06:00",
+      "cpu_one_core_percent": 46.552500793134485,
+      "gpu_device_percent": 49.0
+    }
+  ]
+}

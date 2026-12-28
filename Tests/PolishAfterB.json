@@ -1,0 +1,311 @@
+{
+	"adapter": "NVIDIA GeForce RTX 2060 SUPER",
+	"inventory": {
+		"lights": [
+			{
+				"shadows": true,
+				"type": "DirectionalLight3D"
+			}
+		],
+		"nodes": 1266,
+		"standard_material_textures": [
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Trees/oak_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/EnvironmentLOD/Trees/oak_01_lod1_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/EnvironmentLOD/Trees/oak_01_lod2_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Trees/pine_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/EnvironmentLOD/Trees/pine_01_lod2_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/EnvironmentLOD/Trees/pine_01_lod1_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Trees/birch_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/EnvironmentLOD/Trees/birch_01_lod2_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/EnvironmentLOD/Trees/birch_01_lod1_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Trees/willow_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/EnvironmentLOD/Trees/willow_01_lod2_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/EnvironmentLOD/Trees/willow_01_lod1_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Props/arch_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Rocks/boulder_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Props/cart_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Props/barrel_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/EnvironmentLOD/Trees/oak_02_lod2_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/EnvironmentLOD/Trees/oak_02_lod1_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Rocks/field_rock_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Rocks/rock_cluster_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Rocks/pebble_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Rocks/slab_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Props/stump_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Props/jug_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Props/column_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Props/branch_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Props/fallen_log_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Props/lantern_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Props/crate_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Vegetation/poppy_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Vegetation/tall_grass_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Vegetation/cornflower_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Vegetation/lavender_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Vegetation/fern_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Vegetation/shrub_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Vegetation/daisy_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Vegetation/grass_patch_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Snake/snake_head_snake_iris_basecolor.png",
+				"width": 512
+			},
+			{
+				"height": 1024,
+				"path": "res://Assets/Models/Snake/snake_head_snake_head_surface_basecolor.png",
+				"width": 1024
+			},
+			{
+				"height": 1024,
+				"path": "res://Assets/Models/Snake/snake_head_snake_head_surface_normal.png",
+				"width": 1024
+			},
+			{
+				"height": 1024,
+				"path": "res://Assets/Models/Snake/snake_head_snake_head_surface_roughness.png",
+				"width": 1024
+			},
+			{
+				"height": 1024,
+				"path": "res://Assets/Models/Snake/snake_head_snake_head_ventral_basecolor.png",
+				"width": 1024
+			},
+			{
+				"height": 1024,
+				"path": "res://Assets/Models/Snake/snake_head_snake_head_ventral_normal.png",
+				"width": 1024
+			},
+			{
+				"height": 1024,
+				"path": "res://Assets/Models/Snake/snake_head_snake_head_ventral_roughness.png",
+				"width": 1024
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Pickups/coin_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Pickups/banknotes_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Pickups/coin_stack_01_forest_micro_normal.png",
+				"width": 512
+			}
+		],
+		"standard_surface_materials": 47,
+		"triangles_before_frustum_culling": 4923713,
+		"unique_meshes": 56,
+		"visible_mesh_instances_before_frustum_culling": 1477
+	},
+	"results": [
+		{
+			"body_rebuild_ms": 0.1104,
+			"draw_calls": 460.7,
+			"frames": 90,
+			"mean_ms": 2.98412222222222,
+			"nearby_placements_at_start": 29,
+			"p95_ms": 4.25,
+			"physics_ms": 0.387,
+			"position": "(-20.0, -20.0)",
+			"primitives": 2890840.73333333,
+			"render_cpu_ms": 0.950399999486075,
+			"render_gpu_ms": 2.1465000099606,
+			"scenario": "sparse"
+		},
+		{
+			"body_rebuild_ms": 0.1059,
+			"draw_calls": 237.255555555556,
+			"frames": 90,
+			"mean_ms": 1.92564444444444,
+			"nearby_placements_at_start": 65,
+			"p95_ms": 2.942,
+			"physics_ms": 0.387,
+			"position": "(0.0, 40.0)",
+			"primitives": 1329452.03333333,
+			"render_cpu_ms": 0.583477778567208,
+			"render_gpu_ms": 1.34108889036708,
+			"scenario": "dense"
+		},
+		{
+			"body_rebuild_ms": 0.9921,
+			"draw_calls": 435.566666666667,
+			"frames": 90,
+			"mean_ms": 2.01205555555555,
+			"nearby_placements_at_start": 65,
+			"p95_ms": 3.245,
+			"physics_ms": 1.20333333333333,
+			"position": "(0.0, 40.0)",
+			"primitives": 3084695.22222222,
+			"render_cpu_ms": 0.500400001472897,
+			"render_gpu_ms": 1.59674444463518,
+			"scenario": "long"
+		},
+		{
+			"body_rebuild_ms": 0.1018,
+			"draw_calls": 775.177777777778,
+			"frames": 90,
+			"mean_ms": 3.55034444444444,
+			"nearby_placements_at_start": 65,
+			"p95_ms": 5.823,
+			"physics_ms": 1.317,
+			"position": "(0.0, 40.0)",
+			"primitives": 4655993.34444444,
+			"render_cpu_ms": 1.07748888664775,
+			"render_gpu_ms": 2.86482221815321,
+			"scenario": "many_mobs"
+		}
+	]
+}

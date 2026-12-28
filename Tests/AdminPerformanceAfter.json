@@ -1,0 +1,135 @@
+{
+	"adapter": "NVIDIA GeForce RTX 2060 SUPER",
+	"inventory": {
+		"lights": [
+			{
+				"shadows": true,
+				"type": "DirectionalLight3D"
+			}
+		],
+		"nodes": 1424,
+		"standard_material_textures": [
+			{
+				"height": 512,
+				"path": "res://Assets/Textures/Environment/forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Snake/snake_head_snake_iris_basecolor.png",
+				"width": 512
+			},
+			{
+				"height": 1024,
+				"path": "res://Assets/Models/Snake/snake_head_snake_head_surface_basecolor.png",
+				"width": 1024
+			},
+			{
+				"height": 1024,
+				"path": "res://Assets/Models/Snake/snake_head_snake_head_surface_normal.png",
+				"width": 1024
+			},
+			{
+				"height": 1024,
+				"path": "res://Assets/Models/Snake/snake_head_snake_head_surface_roughness.png",
+				"width": 1024
+			},
+			{
+				"height": 1024,
+				"path": "res://Assets/Models/Snake/snake_head_snake_head_ventral_basecolor.png",
+				"width": 1024
+			},
+			{
+				"height": 1024,
+				"path": "res://Assets/Models/Snake/snake_head_snake_head_ventral_normal.png",
+				"width": 1024
+			},
+			{
+				"height": 1024,
+				"path": "res://Assets/Models/Snake/snake_head_snake_head_ventral_roughness.png",
+				"width": 1024
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Pickups/coin_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Pickups/banknotes_01_forest_micro_normal.png",
+				"width": 512
+			},
+			{
+				"height": 512,
+				"path": "res://Assets/Models/Environment/Pickups/coin_stack_01_forest_micro_normal.png",
+				"width": 512
+			}
+		],
+		"standard_surface_materials": 47,
+		"triangles_before_frustum_culling": 5121083,
+		"unique_meshes": 51,
+		"visible_mesh_instances_before_frustum_culling": 1484
+	},
+	"results": [
+		{
+			"body_rebuild_ms": 0.3158,
+			"draw_calls": 439.175,
+			"frames": 120,
+			"mean_ms": 8.333175,
+			"nearby_placements_at_start": 25,
+			"p95_ms": 8.899,
+			"physics_ms": 0.668125000000001,
+			"position": "(40.0, 30.0)",
+			"primitives": 1517194.99166667,
+			"process_ms": 29.8341416666666,
+			"render_cpu_ms": 0.918374998867512,
+			"render_gpu_ms": 2.17307499349117,
+			"scenario": "sparse"
+		},
+		{
+			"body_rebuild_ms": 0.2334,
+			"draw_calls": 493.791666666667,
+			"frames": 120,
+			"mean_ms": 8.33565,
+			"nearby_placements_at_start": 72,
+			"p95_ms": 8.84,
+			"physics_ms": 0.694666666666665,
+			"position": "(10.0, 40.0)",
+			"primitives": 2307306.09166667,
+			"process_ms": 34.8059666666667,
+			"render_cpu_ms": 0.86820833136638,
+			"render_gpu_ms": 3.16310833096504,
+			"scenario": "dense"
+		},
+		{
+			"body_rebuild_ms": 0.9862,
+			"draw_calls": 500.283333333333,
+			"frames": 120,
+			"mean_ms": 8.333,
+			"nearby_placements_at_start": 72,
+			"p95_ms": 10.032,
+			"physics_ms": 1.46466666666667,
+			"position": "(10.0, 40.0)",
+			"primitives": 2479606.33333333,
+			"process_ms": 17.7384166666667,
+			"render_cpu_ms": 0.728425001104673,
+			"render_gpu_ms": 3.007233329614,
+			"scenario": "long"
+		},
+		{
+			"body_rebuild_ms": 0.2132,
+			"draw_calls": 532.433333333333,
+			"frames": 120,
+			"mean_ms": 8.333575,
+			"nearby_placements_at_start": 72,
+			"p95_ms": 9.005,
+			"physics_ms": 2.13366666666666,
+			"position": "(10.0, 40.0)",
+			"primitives": 2529553.40833333,
+			"process_ms": 15.55375,
+			"render_cpu_ms": 0.941249998410543,
+			"render_gpu_ms": 3.01411666274071,
+			"scenario": "many_mobs"
+		}
+	]
+}

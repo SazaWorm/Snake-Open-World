@@ -1,0 +1,67 @@
+[gd_scene load_steps=11 format=3]
+
+[ext_resource type="Script" path="res://Scripts/Terrain.gd" id="1"]
+[ext_resource type="Script" path="res://Scripts/EnvironmentDecorations.gd" id="2"]
+[ext_resource type="Shader" path="res://Shaders/ForestGround.gdshader" id="3"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/Environment/meadow_color.png" id="4"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/Environment/meadow_normal.png" id="5"]
+[ext_resource type="Script" path="res://Scripts/WorldClouds.gd" id="6"]
+
+[sub_resource type="ProceduralSkyMaterial" id="SkyMaterial"]
+sky_top_color = Color(0.19, 0.43, 0.76, 1)
+sky_horizon_color = Color(0.67, 0.79, 0.88, 1)
+sky_curve = 0.18
+ground_horizon_color = Color(0.67, 0.79, 0.88, 1)
+ground_bottom_color = Color(0.31, 0.37, 0.24, 1)
+
+[sub_resource type="Sky" id="Sky"]
+sky_material = SubResource("SkyMaterial")
+
+[sub_resource type="Environment" id="Environment"]
+background_mode = 2
+sky = SubResource("Sky")
+ambient_light_source = 3
+ambient_light_energy = 0.85
+tonemap_mode = 3
+tonemap_white = 4.0
+adjustment_enabled = true
+adjustment_contrast = 1.04
+adjustment_saturation = 1.06
+fog_enabled = true
+fog_light_color = Color(0.69, 0.79, 0.87, 1)
+fog_density = 0.0018
+fog_sky_affect = 0.18
+
+[sub_resource type="ShaderMaterial" id="Ground"]
+shader = ExtResource("3")
+shader_parameter/ground_color = ExtResource("4")
+shader_parameter/ground_normal = ExtResource("5")
+
+[node name="World" type="Node3D"]
+
+[node name="Environment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-1.02, -0.72, 0)
+light_color = Color(1, 0.94, 0.84, 1)
+light_energy = 1.08
+light_angular_distance = 0.35
+shadow_enabled = true
+directional_shadow_max_distance = 60.0
+directional_shadow_fade_start = 0.78
+directional_shadow_blend_splits = true
+
+[node name="Terrain" type="StaticBody3D" parent="."]
+script = ExtResource("1")
+
+[node name="Surface" type="MeshInstance3D" parent="Terrain"]
+material_override = SubResource("Ground")
+
+[node name="Collision" type="CollisionShape3D" parent="Terrain"]
+
+[node name="Decorations" type="Node3D" parent="."]
+script = ExtResource("2")
+
+[node name="Clouds" type="Node3D" parent="."]
+script = ExtResource("6")
