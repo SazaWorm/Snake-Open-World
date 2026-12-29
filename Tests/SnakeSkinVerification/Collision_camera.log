@@ -1,0 +1,24 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+OK Collision overlay shows shapes
+OK Collision overlay toggles off
+OK Turn in place
+OK Close camera
+OK Wide camera
+OK World shapes cached
+OK Plants have no collider
+OK Large rock does not cause lift
+OK Empty ground has no lift
+OK Empty space is clear
+OK Tree collider available
+OK Tree blocks head
+OK Space beside trunk is clear
+OK Log end blocks head
+OK Multiple body sections
+OK Body section query 0
+OK Body section query 6
+OK Body section query 12
+World shapes: 134; snake bodies: 14
+OK Broken collider disabled
+OK Head fitted to mesh
+Failures: 0

@@ -1,0 +1,140 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+OK: Реальные NPC получили разные допустимые скины
+OK: Восемь карточек в настройках
+OK: Последовательные скины различаются
+OK: Случайная выборка покрывает все восемь скинов
+OK: Полный GLB emerald
+OK: Размеры и ориентация GLB emerald
+OK: Геометрия полного GLB emerald
+OK: UV и нормали полного GLB emerald
+OK: Карты полного GLB emerald
+OK: Ресурсы emerald
+OK: Поверхности тела и хвоста emerald
+OK: Карты материала emerald
+OK: Карты материала emerald
+OK: Выбор в интерфейсе emerald
+OK: Материал игрока emerald
+OK: Прогресс сохранён emerald
+OK: Полный GLB crimson
+OK: Размеры и ориентация GLB crimson
+OK: Геометрия полного GLB crimson
+OK: UV и нормали полного GLB crimson
+OK: Карты полного GLB crimson
+OK: Ресурсы crimson
+OK: Поверхности тела и хвоста crimson
+OK: Карты материала crimson
+OK: Карты материала crimson
+OK: Выбор в интерфейсе crimson
+OK: Материал игрока crimson
+OK: Прогресс сохранён crimson
+OK: Полный GLB azure
+OK: Размеры и ориентация GLB azure
+OK: Геометрия полного GLB azure
+OK: UV и нормали полного GLB azure
+OK: Карты полного GLB azure
+OK: Ресурсы azure
+OK: Поверхности тела и хвоста azure
+OK: Карты материала azure
+OK: Карты материала azure
+OK: Выбор в интерфейсе azure
+OK: Материал игрока azure
+OK: Прогресс сохранён azure
+OK: Полный GLB golden
+OK: Размеры и ориентация GLB golden
+OK: Геометрия полного GLB golden
+OK: UV и нормали полного GLB golden
+OK: Карты полного GLB golden
+OK: Ресурсы golden
+OK: Поверхности тела и хвоста golden
+OK: Карты материала golden
+OK: Карты материала golden
+OK: Выбор в интерфейсе golden
+OK: Материал игрока golden
+OK: Прогресс сохранён golden
+OK: Полный GLB obsidian
+OK: Размеры и ориентация GLB obsidian
+OK: Геометрия полного GLB obsidian
+OK: UV и нормали полного GLB obsidian
+OK: Карты полного GLB obsidian
+OK: Ресурсы obsidian
+OK: Поверхности тела и хвоста obsidian
+OK: Карты материала obsidian
+OK: Карты материала obsidian
+OK: Выбор в интерфейсе obsidian
+OK: Материал игрока obsidian
+OK: Прогресс сохранён obsidian
+OK: Полный GLB ivory
+OK: Размеры и ориентация GLB ivory
+OK: Геометрия полного GLB ivory
+OK: UV и нормали полного GLB ivory
+OK: Карты полного GLB ivory
+OK: Ресурсы ivory
+OK: Поверхности тела и хвоста ivory
+OK: Карты материала ivory
+OK: Карты материала ivory
+OK: Выбор в интерфейсе ivory
+OK: Материал игрока ivory
+OK: Прогресс сохранён ivory
+OK: Полный GLB violet
+OK: Размеры и ориентация GLB violet
+OK: Геометрия полного GLB violet
+OK: UV и нормали полного GLB violet
+OK: Карты полного GLB violet
+OK: Ресурсы violet
+OK: Поверхности тела и хвоста violet
+OK: Карты материала violet
+OK: Карты материала violet
+OK: Выбор в интерфейсе violet
+OK: Материал игрока violet
+OK: Прогресс сохранён violet
+OK: Полный GLB copper
+OK: Размеры и ориентация GLB copper
+OK: Геометрия полного GLB copper
+OK: UV и нормали полного GLB copper
+OK: Карты полного GLB copper
+OK: Ресурсы copper
+OK: Поверхности тела и хвоста copper
+OK: Карты материала copper
+OK: Карты материала copper
+OK: Выбор в интерфейсе copper
+OK: Материал игрока copper
+OK: Прогресс сохранён copper
+OK: Некорректный идентификатор
+OK: Другие настройки сохранены
+OK: Игрок двигался перед сменой скина
+OK: Смена скина в паузе сохраняет движение и прогресс
+OK: Создан NPC emerald
+OK: Создан NPC crimson
+OK: Создан NPC azure
+OK: Создан NPC golden
+OK: Создан NPC obsidian
+OK: Создан NPC ivory
+OK: Создан NPC violet
+OK: Создан NPC copper
+SKIN_BENCH 8 NPC, 30 ticks ms: 56.449
+OK: Движение и стабильный скин NPC 0
+OK: Смерть NPC 0
+OK: Движение и стабильный скин NPC 1
+OK: Смерть NPC 1
+OK: Движение и стабильный скин NPC 2
+OK: Смерть NPC 2
+OK: Движение и стабильный скин NPC 3
+OK: Смерть NPC 3
+OK: Движение и стабильный скин NPC 4
+OK: Смерть NPC 4
+OK: Движение и стабильный скин NPC 5
+OK: Смерть NPC 5
+OK: Движение и стабильный скин NPC 6
+OK: Смерть NPC 6
+OK: Движение и стабильный скин NPC 7
+OK: Смерть NPC 7
+OK: Удаление NPC 0
+OK: Удаление NPC 1
+OK: Удаление NPC 2
+OK: Удаление NPC 3
+OK: Удаление NPC 4
+OK: Удаление NPC 5
+OK: Удаление NPC 6
+OK: Удаление NPC 7
+SKIN_TEST complete, checks=136 failed=0

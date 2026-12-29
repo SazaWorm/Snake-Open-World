@@ -1,0 +1,162 @@
+[
+  {
+    "Path": "Assets/SnakeSkins/Models/Snake_01_Emerald.glb",
+    "Match": true,
+    "SHA256": "C5240E9E629E0480A2DD685B79E8B3B9D8E2423739E0A720AB3BE156DEA09E18"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Models/Snake_02_Crimson.glb",
+    "Match": true,
+    "SHA256": "F5A8FCFDF889CA282ED70F885076693FA89A7E5A105352E41135F4F24337F15E"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Models/Snake_03_Azure.glb",
+    "Match": true,
+    "SHA256": "942250C8F5CA4E07EB7187314F438FA9A45A1A91A74D7E0BB781059C1C4139BB"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Models/Snake_04_Golden.glb",
+    "Match": true,
+    "SHA256": "09F67A5E64583DE7CE4BD39CFCE5D65104C9526A927252FEA9271EABCBF7CDCF"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Models/Snake_05_Obsidian.glb",
+    "Match": true,
+    "SHA256": "FF343002BF32171674D46FC2EAA99048DA5A8B41F9298B2A59B3F5D7B601FF71"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Models/Snake_06_Ivory.glb",
+    "Match": true,
+    "SHA256": "4B6ED03E7C64AB5E83FD66B1223BB0AB9B44CFA76EBBC515C942BE22C9D08864"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Models/Snake_07_Violet.glb",
+    "Match": true,
+    "SHA256": "DCEA63780FFD19FD1CC49DD1C180D9E56E371CCF77F0C7ADF47A06E624690F9A"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Models/Snake_08_Copper.glb",
+    "Match": true,
+    "SHA256": "FAAFA7AB956D3689882A9588CD048A34E6C4D2F46FD64E7D1B889C8155869FA8"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Templates/Snake_01_Emerald/body.glb",
+    "Match": true,
+    "SHA256": "25C2C6187E3106656A561C659E215842F11E679FFE9D2281F9EF849ADA2CBC0D"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Templates/Snake_01_Emerald/head.glb",
+    "Match": true,
+    "SHA256": "A1DFA9D3D432AE18A1DB1AF8F7EC05484261B71B8D170AF8DB5CE861D47ACB04"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Templates/Snake_01_Emerald/tail.glb",
+    "Match": true,
+    "SHA256": "3ED809B097678B705DFD8E14AA98361E6CD64176F5020F103BB41D7CC81F4C58"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Templates/Snake_02_Crimson/body.glb",
+    "Match": true,
+    "SHA256": "CBE6B1984000D73D10226C09DD59B66F219AE1087EE5882BF6B903464DE4CFD1"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Templates/Snake_02_Crimson/head.glb",
+    "Match": true,
+    "SHA256": "85F626E91E41583794C69E99A7090B8672C5E247BF4EEA8570A6BBB070C5990C"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Templates/Snake_02_Crimson/tail.glb",
+    "Match": true,
+    "SHA256": "BA166675128F1DE5BDDECA879DD4B55823E6271C7B21A04A024B9AF4B38682E5"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Templates/Snake_03_Azure/body.glb",
+    "Match": true,
+    "SHA256": "60A8CADCB7DAF93C71855573BF71BF9B3347346CDC713750310E8AAA6B430DF2"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Templates/Snake_03_Azure/head.glb",
+    "Match": true,
+    "SHA256": "53B472F271F3168D81C2DCEA6BBD1CE2DD123F6D2040007ECB0D4AB3FEA2C524"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Templates/Snake_03_Azure/tail.glb",
+    "Match": true,
+    "SHA256": "0F14ED0B676AC5DC43F29A8C7A33EF1C421DE14589D1441C9D0BFB81A09876BB"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Templates/Snake_04_Golden/body.glb",
+    "Match": true,
+    "SHA256": "7D9988EA279FD7140C9A8E7C94FC65D51C3E24487BDB3D032A457DA3BD8E6E03"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Templates/Snake_04_Golden/head.glb",
+    "Match": true,
+    "SHA256": "7F941CB27BBF2FEBA86575C28458E6674C87F7BC5C22AEBC7264D63303766E87"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Templates/Snake_04_Golden/tail.glb",
+    "Match": true,
+    "SHA256": "F20A0E8C1466C49FCD80F566208DB4A48135C1FA817A5310196BE6948B75A79D"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Templates/Snake_05_Obsidian/body.glb",
+    "Match": true,
+    "SHA256": "FA9BF378095FCAA69CD4E3612D838DD200A1C886B2B005C85E723F62BBB53BF0"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Templates/Snake_05_Obsidian/head.glb",
+    "Match": true,
+    "SHA256": "10BF4F98449C3D80C893982FF74E86AE3833428C84BBCFBF52FF446ECC0443AF"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Templates/Snake_05_Obsidian/tail.glb",
+    "Match": true,
+    "SHA256": "82F56A09A18F056F3D84AEA585A1C903AC048D79DD8163B3DF1BA524BE6343A1"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Templates/Snake_06_Ivory/body.glb",
+    "Match": true,
+    "SHA256": "DE61F5AFA9A3366F44CC8ECA6AB7F5BA7B610CD773EF6E0B8B229C7DB7569BEB"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Templates/Snake_06_Ivory/head.glb",
+    "Match": true,
+    "SHA256": "F3FB50CE205F693266666A65696680CB01EF4A1199045C3D8A92EBC48B91936C"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Templates/Snake_06_Ivory/tail.glb",
+    "Match": true,
+    "SHA256": "CE65BD523A1245A4CA1D42F41C8F0E7BC1BAB3DF0B81BC768F3AA8FB906E3843"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Templates/Snake_07_Violet/body.glb",
+    "Match": true,
+    "SHA256": "2EC6C1D4D4AF410FE9DF8DC510895EB8CD898B07681D20C9D6138EAF064A44F6"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Templates/Snake_07_Violet/head.glb",
+    "Match": true,
+    "SHA256": "328FB40F46BDBFF0A3CEEFE02BAF24F91353971713D7238DFD8C547F9F15CB18"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Templates/Snake_07_Violet/tail.glb",
+    "Match": true,
+    "SHA256": "D65BFE338078E22F4D3A81D54308BA9C150F61E7583F6E129379B3479FD5908A"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Templates/Snake_08_Copper/body.glb",
+    "Match": true,
+    "SHA256": "A99134E291C059899CD8DAA306AF6B5716C624C516264C9760FB9C92095ADFB6"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Templates/Snake_08_Copper/head.glb",
+    "Match": true,
+    "SHA256": "7B4D178B07FBA36AEA530629C3AEAF122C5A023FD18E29F8EEBE61F0C265CC1F"
+  },
+  {
+    "Path": "Assets/SnakeSkins/Templates/Snake_08_Copper/tail.glb",
+    "Match": true,
+    "SHA256": "1D59B2F2963DEDB87CB37577E10104E963B857156B1D6317E5574182F0F44587"
+  }
+]

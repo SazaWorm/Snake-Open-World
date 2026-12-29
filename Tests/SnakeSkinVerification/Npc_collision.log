@@ -1,0 +1,18 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+NPC_TEST 0 PASS Начальное число NPC: 3
+NPC_TEST 11 PASS Три секунды движения в мире с препятствиями, переместилось: 3
+NPC_BENCH snapshot_and_resolve_us 346.1
+NPC_TEST 1 PASS Игрок пересёк тело NPC, показан экран проигрыша
+NPC_TEST 2 PASS NPC атаковал тело игрока
+NPC_TEST 3 PASS Погиб только атакующий NPC
+NPC_TEST 4 PASS Параллельный проход с зазором
+NPC_TEST 5 PASS Контакт голов без гибели
+NPC_TEST 6 PASS Реальное пересечение головы со своим телом исключено
+NPC_TEST 7 PASS Погибший NPC удалён из дерева и реестра
+NPC_TEST 8 PASS Атака изогнутого тела
+NPC_TEST 9 PASS Скорости 16 и 0.5
+NPC_TEST 10 PASS Два атакующих в одном кадре
+NPC_TEST 12 PASS Непрерывная проверка при перемещении на 4 единицы за кадр
+NPC_TEST 13 PASS Сближение голов до контакта
+NPC_TEST COMPLETE

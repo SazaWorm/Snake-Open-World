@@ -2,13 +2,12 @@ extends Node3D
 ## Управляет состояниями игры, настройками и результатами сбора.
 
 signal state_changed(new_state: State)
-enum State { MENU, PLAYING, PAUSED, SETTINGS }
+enum State { MENU, PLAYING, PAUSED, SETTINGS, DEAD }
 
 const SETTINGS_PATH := "user://settings.cfg"
-const COLORS := [Color(0.12, 0.69, 0.48), Color(0.24, 0.57, 0.94), Color(0.96, 0.48, 0.21), Color(0.69, 0.35, 0.88)]
-var colors := COLORS
+const Skins := preload("res://Scripts/SnakeSkins.gd")
 var settings_path := SETTINGS_PATH
-var color_index := 0
+var skin_id := Skins.DEFAULT_ID
 var state: State = State.MENU
 var food_count := 0
 var _settings_return: State = State.MENU
@@ -38,7 +37,17 @@ func _process(delta: float) -> void:
 
 
 func start_game() -> void:
+	if state == State.DEAD:
+		return
 	_show_state(State.PLAYING)
+
+func kill_player() -> void:
+	if state != State.PLAYING:
+		return
+	_show_state(State.DEAD)
+
+func is_game_over() -> bool:
+	return state == State.DEAD
 
 
 func set_game_paused(is_paused: bool) -> void:
@@ -120,9 +129,13 @@ func _apply_tuning(key := "*") -> void:
 		decor.set_plant_density(_values.plant_density)
 
 
-func next_color() -> void:
-	color_index = (color_index + 1) % colors.size()
-	$Snake.set_snake_color(colors[color_index])
+func select_skin(id: String) -> void:
+	if Skins.valid_id(id) != id:
+		return
+	skin_id = id
+	if $Snake.has_method("set_skin"):
+		$Snake.set_skin(skin_id)
+	_save_skin()
 
 
 func _show_state(next_state: State) -> void:
@@ -130,7 +143,7 @@ func _show_state(next_state: State) -> void:
 	if state == State.PLAYING:
 		$Sound.start_music()
 	get_tree().paused = state != State.PLAYING
-	var screens := {State.MENU: "menu", State.PLAYING: "playing", State.PAUSED: "paused", State.SETTINGS: "settings"}
+	var screens := {State.MENU: "menu", State.PLAYING: "playing", State.PAUSED: "paused", State.SETTINGS: "settings", State.DEAD: "game_over"}
 	$GameUI.show_screen(screens[state])
 	state_changed.emit(state)
 
@@ -171,15 +184,27 @@ func _input(event: InputEvent) -> void:
 func _load_settings() -> void:
 	var config := ConfigFile.new()
 	if FileAccess.file_exists(settings_path) and config.load(settings_path) == OK:
-		color_index = clampi(int(config.get_value("settings", "color", 0)), 0, colors.size() - 1)
-	$Snake.set_snake_color(colors[color_index])
+		if config.has_section_key("settings", "skin_id"):
+			skin_id = Skins.valid_id(config.get_value("settings", "skin_id"))
+		else:
+			var legacy := ["emerald", "azure", "copper", "violet"]
+			var old: Variant = config.get_value("settings", "color", 0)
+			if old is int:
+				skin_id = legacy[clampi(old, 0, legacy.size() - 1)]
+	if $Snake.has_method("set_skin"):
+		$Snake.set_skin(skin_id)
 
-
-func _save_settings() -> void:
+func _save_skin() -> void:
 	var config := ConfigFile.new()
-	config.set_value("settings", "color", color_index)
+	if FileAccess.file_exists(settings_path) and config.load(settings_path) != OK:
+		push_warning("Не удалось прочитать настройки, файл оставлен без изменений")
+		return
+	config.set_value("settings", "skin_id", skin_id)
 	var error := config.save(settings_path)
 	if error != OK:
 		push_warning("Не удалось сохранить настройки: %s" % error_string(error))
+
+func _save_settings() -> void:
+	_save_skin()
 	if GameTuning.save() != OK:
 		push_warning("Не удалось сохранить параметры игры")

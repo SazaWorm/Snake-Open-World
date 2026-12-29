@@ -1,0 +1,26 @@
+[
+	{
+		"milliseconds": 2699.569,
+		"scene": "world initialization"
+	},
+	{
+		"active_npcs_max": 3,
+		"active_npcs_min": 3,
+		"fps": 60.0368826582464,
+		"frames": 180,
+		"scene": "3 autonomous NPC + world",
+		"seconds": 2.998157,
+		"static_bytes": 239373615.0,
+		"video_bytes": 501116928.0
+	},
+	{
+		"active_npcs_max": 8,
+		"active_npcs_min": 7,
+		"fps": 60.1438440269645,
+		"frames": 180,
+		"scene": "8 autonomous NPC + world",
+		"seconds": 2.992825,
+		"static_bytes": 240666627.0,
+		"video_bytes": 540307456.0
+	}
+]

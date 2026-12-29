@@ -7,6 +7,7 @@ const HeadBlend := preload("res://Shaders/SnakeHeadBlend.gdshader")
 const CollisionRig := preload("res://Scripts/SnakeCollisionRig.gd")
 const StunStars := preload("res://Scripts/StunStars.gd")
 const GroundEffects := preload("res://Scripts/SnakeGroundEffects.gd")
+const Skins := preload("res://Scripts/SnakeSkins.gd")
 @export var snake_color := Color(0.12, 0.69, 0.48)
 @export var decorations: Node3D
 var _yaw := 0.0
@@ -26,26 +27,11 @@ var _hiss_cooldown := 0.0
 var _breath_timer := 5.0
 var _ground_effects
 @onready var head: Node3D = $Head
+@onready var _snake_arena = get_node_or_null("../SnakeArena")
 
 
 func _ready() -> void:
-	var skin := $Head/Visual/Model/Snake_Head as MeshInstance3D
-	for s in range(skin.mesh.get_surface_count()):
-		var original := skin.mesh.surface_get_material(s) as StandardMaterial3D
-		var body := $Body._materials[mini(s, $Body._materials.size() - 1)] as StandardMaterial3D
-		var mat := ShaderMaterial.new()
-		mat.shader = HeadBlend
-		mat.set_shader_parameter("head_color", original.albedo_texture)
-		mat.set_shader_parameter("head_normal", original.normal_texture)
-		mat.set_shader_parameter("head_rough", original.roughness_texture)
-		mat.set_shader_parameter("head_depth", original.normal_scale)
-		mat.set_shader_parameter("body_color", body.albedo_texture)
-		mat.set_shader_parameter("body_normal", body.normal_texture)
-		mat.set_shader_parameter("body_rough", body.roughness_texture)
-		mat.set_shader_parameter("body_depth", body.normal_scale)
-		skin.set_surface_override_material(s, mat)
-		_head_materials.append(mat)
-	set_snake_color(snake_color)
+	set_skin(Skins.DEFAULT_ID)
 	_update_head()
 	head.reset_physics_interpolation()
 	$Body.initialize(head.position)
@@ -59,6 +45,14 @@ func _ready() -> void:
 		decorations.rammed.connect(_on_rammed)
 		decorations.bumped.connect(_on_bumped)
 
+func set_skin(id: String) -> void:
+	var skin := Skins.resources(id)
+	if skin.is_empty():
+		return
+	$Body.set_skin_geometry(skin)
+	$Body.set_skin_materials(skin.body_materials)
+	_head_materials = Skins.apply_head($Head/Visual/Model, skin)
+
 
 func set_snake_color(color: Color) -> void:
 	snake_color = color
@@ -68,6 +62,8 @@ func set_snake_color(color: Color) -> void:
 
 
 func _physics_process(delta: float) -> void:
+	if _snake_arena != null:
+		_snake_arena.capture_player_before()
 	var tuning: Dictionary = GameTuning.values
 	_stun_left = maxf(0.0, _stun_left - delta)
 	var control := 1.0 - control_restriction * smoothstep(0.0, 0.4, _stun_left)

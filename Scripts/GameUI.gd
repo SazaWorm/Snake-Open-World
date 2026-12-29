@@ -5,6 +5,7 @@ const INK := Color(0.07, 0.16, 0.19)
 const PAPER := Color(0.9, 0.96, 0.88)
 const GOLD := Color(1.0, 0.77, 0.32)
 const MINT := Color(0.43, 0.89, 0.69)
+const Skins := preload("res://Scripts/SnakeSkins.gd")
 var game
 var _hud: Control
 var _menu: Control
@@ -15,7 +16,11 @@ var _food_label: Label
 var _status: Label
 var _boost: ProgressBar
 var _sliders := {}
-var _color_button: Button
+var _skin_buttons := {}
+var _skin_group := ButtonGroup.new()
+var _pause_title: Label
+var _pause_settings: Button
+var _pause_menu: Button
 
 
 func _ready() -> void:
@@ -39,20 +44,26 @@ func bind_game(manager) -> void:
 func sync_settings() -> void:
 	for key in _sliders:
 		_sliders[key].set_value_no_signal(game.get_setting(key))
-	_update_color_button()
+	_update_skin_buttons()
 
 
 func show_screen(screen: String) -> void:
 	_hud.visible = screen == "playing"
 	_menu.visible = screen == "menu"
-	_pause.visible = screen == "paused"
+	_pause.visible = screen == "paused" or screen == "game_over"
+	if _pause.visible:
+		_pause_title.text = "Игра окончена" if screen == "game_over" else "Пауза"
+		(_pause.get_meta("first") as Button).text = "В главное меню" if screen == "game_over" else "Продолжить"
+		_pause_settings.visible = screen != "game_over"
+		_pause_menu.visible = screen != "game_over"
 	_settings.visible = screen == "settings"
 	if screen == "menu":
 		_menu.get_meta("first").grab_focus.call_deferred()
-	elif screen == "paused":
+	elif screen == "paused" or screen == "game_over":
 		_pause.get_meta("first").grab_focus.call_deferred()
 	elif screen == "settings":
-		_settings.get_meta("first").grab_focus.call_deferred()
+		var first: Control = _skin_buttons.get(game.skin_id, _settings.get_meta("first"))
+		first.grab_focus.call_deferred()
 
 
 func update_hud(length: float, food: int, boosting: bool, danger: bool, notice: String) -> void:
@@ -163,20 +174,88 @@ func _build_menu() -> void:
 
 func _build_pause() -> void:
 	var box := _panel(_pause, -185, -165, 185, 165, 0.5, 0.5)
-	_label(box, "Пауза", 30, GOLD)
-	var first := _button(box, "Продолжить", func(): game.start_game(), true)
+	_pause_title = _label(box, "Пауза", 30, GOLD)
+	var first := _button(box, "Продолжить", func():
+		if game.is_game_over():
+			game.return_to_menu()
+		else:
+			game.start_game()
+	, true)
 	_pause.set_meta("first", first)
-	_button(box, "Настройки", func(): game.open_settings())
-	_button(box, "В главное меню", func(): game.return_to_menu())
+	_pause_settings = _button(box, "Настройки", func(): game.open_settings())
+	_pause_menu = _button(box, "В главное меню", func(): game.return_to_menu())
 
 
 func _build_settings() -> void:
-	var box := _panel(_settings, -225, -250, 225, 250, 0.5, 0.5)
-	_label(box, "Настройки", 30, GOLD)
+	var box := _panel(_settings, -405, -255, 405, 255, 0.5, 0.5)
+	box.add_theme_constant_override("separation", 8)
+	_label(box, "Настройки", 27, GOLD)
+	_label(box, "Окраска змейки", 16, MINT)
+	var grid := GridContainer.new()
+	box.add_child(grid)
+	grid.columns = 4
+	grid.add_theme_constant_override("h_separation", 8)
+	grid.add_theme_constant_override("v_separation", 8)
+	for item in Skins.ENTRIES:
+		var id: String = item.id
+		var card := Button.new()
+		grid.add_child(card)
+		card.custom_minimum_size = Vector2(179, 106)
+		card.toggle_mode = true
+		card.button_group = _skin_group
+		card.tooltip_text = item.name
+		card.add_theme_stylebox_override("normal", _style(Color(0.10, 0.22, 0.24), 10, 0))
+		card.add_theme_stylebox_override("hover", _style(Color(0.20, 0.37, 0.34), 10, 0))
+		var selected := _style(Color(0.14, 0.31, 0.28), 10, 0)
+		selected.set_border_width_all(3)
+		selected.border_color = GOLD
+		card.add_theme_stylebox_override("pressed", selected)
+		card.add_theme_stylebox_override("hover_pressed", selected)
+		card.add_theme_stylebox_override("focus", _focus_style())
+		var preview := TextureRect.new()
+		card.add_child(preview)
+		preview.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		preview.texture = load(Skins.preview_path(item)) as Texture2D
+		preview.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		preview.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+		preview.anchor_right = 1.0
+		preview.anchor_bottom = 1.0
+		preview.offset_left = 4
+		preview.offset_right = -4
+		preview.offset_top = 3
+		preview.offset_bottom = -25
+		var title := Label.new()
+		card.add_child(title)
+		title.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		title.text = item.name
+		title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		title.add_theme_font_size_override("font_size", 13)
+		title.add_theme_color_override("font_color", PAPER)
+		title.anchor_right = 1.0
+		title.anchor_top = 1.0
+		title.anchor_bottom = 1.0
+		title.offset_top = -25
+		title.offset_bottom = -3
+		card.pressed.connect(func():
+			if is_instance_valid(game):
+				game.ui_sound()
+				game.select_skin(id)
+				_update_skin_buttons()
+		)
+		_skin_buttons[id] = card
+	var sliders := GridContainer.new()
+	box.add_child(sliders)
+	sliders.columns = 2
+	sliders.add_theme_constant_override("h_separation", 18)
 	for item in [["music", "Музыка", 0.0, 1.0], ["effects", "Эффекты", 0.0, 1.0], ["ambient", "Окружение", 0.0, 1.0], ["distance", "Расстояние камеры", 2.0, 30.0]]:
-		_label(box, item[1], 15, MINT)
+		var row := VBoxContainer.new()
+		sliders.add_child(row)
+		row.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		row.custom_minimum_size.x = 360
+		row.add_theme_constant_override("separation", 1)
+		_label(row, item[1], 14, MINT)
 		var slider := HSlider.new()
-		box.add_child(slider)
+		row.add_child(slider)
 		slider.min_value = item[2]
 		slider.max_value = item[3]
 		slider.step = 0.05 if item[0] != "distance" else 0.5
@@ -187,17 +266,14 @@ func _build_settings() -> void:
 			if is_instance_valid(game):
 				game.change_setting(key, value)
 		)
-	_color_button = _button(box, "Цвет змейки", func(): 
-		game.next_color()
-		_update_color_button()
-	)
 	var back := _button(box, "Назад", func(): game.close_settings(), true)
 	_settings.set_meta("first", back)
 
 
-func _update_color_button() -> void:
+func _update_skin_buttons() -> void:
 	if is_instance_valid(game):
-		_color_button.text = "Цвет змейки  %d / %d" % [game.color_index + 1, game.colors.size()]
+		for id in _skin_buttons:
+			_skin_buttons[id].set_pressed_no_signal(id == game.skin_id)
 
 
 func _build_hud() -> void:

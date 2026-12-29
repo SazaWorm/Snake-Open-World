@@ -1,0 +1,30 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+OK Flat movement
+OK Turning
+OK Growth
+OK Body collision capsules
+OK Traversable scenery registered
+OK Rock crossing height
+OK Rock blocks at ground level
+OK Rock clears at height
+Rock crossing: peak=0.32829289497591 required=0.31868582963943 position=(-16.73153, -10.57686) target=(-21.16605, -10.70415)
+OK Snake crawls across rock
+OK Snake crawls across its own trail
+OK Self crossing requests lift
+OK Unused trail cannot cause lift
+OK Low speed blocks
+OK Low speed preserves prop
+OK High speed breaks prop
+OK Impact triggers stun
+OK Stun stars appear
+OK Stun expires
+OK Control restored
+OK Independent audio levels
+OK Tongue triggers hiss
+Burst creation ms: 8.897
+OK Eight consecutive breaks
+OK Burst stun expires
+OK Wood prop available
+OK Moving snake rams wooden prop
+Failures: 0

@@ -1,0 +1,882 @@
+{
+  "file": "C:\\Users\\203\\Documents\\my-first-test-game-er\\Assets\\Blender\\Snake\\snake_character.blend",
+  "collections": [
+    "01 Head",
+    "02 Deformation templates",
+    "03 Curved preview body",
+    "04 Studio"
+  ],
+  "objects": [
+    {
+      "name": "Cool fill",
+      "type": "LIGHT",
+      "parent": null,
+      "location": [
+        -3.0,
+        0.5,
+        2.0
+      ],
+      "rotation": [
+        1.00685,
+        -0.0,
+        -1.89255
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "modifiers": [],
+      "animation": false
+    },
+    {
+      "name": "Eye_Globe_0.34",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.35662,
+        0.51797,
+        0.09686
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.176,
+        0.11,
+        0.08
+      ],
+      "modifiers": [],
+      "animation": false,
+      "vertices": 610,
+      "polygons": 640,
+      "uv": [
+        "UVMap"
+      ],
+      "materials": [
+        "Iris | radial amber fibres"
+      ],
+      "vertex_groups": 0,
+      "shape_keys": false
+    },
+    {
+      "name": "Eye_Globe_2.8",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        -0.35662,
+        0.51797,
+        0.09686
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.176,
+        0.11,
+        0.08
+      ],
+      "modifiers": [],
+      "animation": false,
+      "vertices": 610,
+      "polygons": 640,
+      "uv": [
+        "UVMap"
+      ],
+      "materials": [
+        "Iris | radial amber fibres"
+      ],
+      "vertex_groups": 0,
+      "shape_keys": false
+    },
+    {
+      "name": "Jaw_seam_-1",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.29763,
+        0.59608,
+        0.03023
+      ],
+      "modifiers": [],
+      "animation": false,
+      "vertices": 440,
+      "polygons": 430,
+      "uv": [
+        "UVMap"
+      ],
+      "materials": [
+        "Mouth and nostril recess"
+      ],
+      "vertex_groups": 0,
+      "shape_keys": false
+    },
+    {
+      "name": "Jaw_seam_1",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.29763,
+        0.59608,
+        0.03023
+      ],
+      "modifiers": [],
+      "animation": false,
+      "vertices": 440,
+      "polygons": 430,
+      "uv": [
+        "UVMap"
+      ],
+      "materials": [
+        "Mouth and nostril recess"
+      ],
+      "vertex_groups": 0,
+      "shape_keys": false
+    },
+    {
+      "name": "Key softbox",
+      "type": "LIGHT",
+      "parent": null,
+      "location": [
+        1.0,
+        1.0,
+        4.0
+      ],
+      "rotation": [
+        0.42343,
+        -0.0,
+        2.55359
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "modifiers": [],
+      "animation": false
+    },
+    {
+      "name": "Preview_curved_body_and_tail",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        2.27996,
+        5.20016,
+        0.54
+      ],
+      "modifiers": [],
+      "animation": false,
+      "vertices": 13376,
+      "polygons": 13313,
+      "uv": [
+        "UVMap"
+      ],
+      "materials": [
+        "Dorsal | umber and gold",
+        "Ventral | warm scutes"
+      ],
+      "vertex_groups": 0,
+      "shape_keys": false
+    },
+    {
+      "name": "Rim",
+      "type": "LIGHT",
+      "parent": null,
+      "location": [
+        1.0,
+        -4.0,
+        2.5
+      ],
+      "rotation": [
+        0.72973,
+        -0.0,
+        0.46365
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "modifiers": [],
+      "animation": false
+    },
+    {
+      "name": "Snake_Body_Section",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.58,
+        1.2,
+        0.45
+      ],
+      "modifiers": [],
+      "animation": false,
+      "vertices": 3136,
+      "polygons": 3072,
+      "uv": [
+        "UVMap"
+      ],
+      "materials": [
+        "Dorsal | umber and gold",
+        "Ventral | warm scutes"
+      ],
+      "vertex_groups": 0,
+      "shape_keys": false
+    },
+    {
+      "name": "Snake_Head",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.83165,
+        0.925,
+        0.5059
+      ],
+      "modifiers": [],
+      "animation": false,
+      "vertices": 10368,
+      "polygons": 10241,
+      "uv": [
+        "UVMap"
+      ],
+      "materials": [
+        "Head | graduated scales",
+        "Ventral | head transition"
+      ],
+      "vertex_groups": 0,
+      "shape_keys": false
+    },
+    {
+      "name": "Snake_Tail",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        -1.2,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.59831,
+        1.6,
+        0.45
+      ],
+      "modifiers": [],
+      "animation": false,
+      "vertices": 4160,
+      "polygons": 4097,
+      "uv": [
+        "UVMap"
+      ],
+      "materials": [
+        "Dorsal | umber and gold",
+        "Ventral | warm scutes"
+      ],
+      "vertex_groups": 0,
+      "shape_keys": false
+    },
+    {
+      "name": "Studio camera",
+      "type": "CAMERA",
+      "parent": null,
+      "location": [
+        2.0,
+        2.4,
+        1.45
+      ],
+      "rotation": [
+        1.09708,
+        -0.0,
+        2.35619
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "modifiers": [],
+      "animation": false
+    },
+    {
+      "name": "Tongue_Fork_-1",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.09626,
+        0.19,
+        0.05929
+      ],
+      "modifiers": [],
+      "animation": false,
+      "vertices": 252,
+      "polygons": 241,
+      "uv": [
+        "UVMap"
+      ],
+      "materials": [
+        "Tongue | muted rose"
+      ],
+      "vertex_groups": 0,
+      "shape_keys": false
+    },
+    {
+      "name": "Tongue_Fork_1",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.09626,
+        0.19,
+        0.05929
+      ],
+      "modifiers": [],
+      "animation": false,
+      "vertices": 252,
+      "polygons": 241,
+      "uv": [
+        "UVMap"
+      ],
+      "materials": [
+        "Tongue | muted rose"
+      ],
+      "vertex_groups": 0,
+      "shape_keys": false
+    },
+    {
+      "name": "Tongue_Stem",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.04,
+        0.23,
+        0.051
+      ],
+      "modifiers": [],
+      "animation": false,
+      "vertices": 300,
+      "polygons": 289,
+      "uv": [
+        "UVMap"
+      ],
+      "materials": [
+        "Tongue | muted rose"
+      ],
+      "vertex_groups": 0,
+      "shape_keys": false
+    },
+    {
+      "name": "Ventral fill",
+      "type": "LIGHT",
+      "parent": null,
+      "location": [
+        0.0,
+        -1.0,
+        -3.0
+      ],
+      "rotation": [
+        0.0,
+        3.14159,
+        -0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "modifiers": [],
+      "animation": false
+    }
+  ],
+  "materials": [
+    {
+      "name": "Dorsal | umber and gold",
+      "nodes": [
+        {
+          "type": "BSDF_PRINCIPLED",
+          "name": "Principled BSDF",
+          "image": null
+        },
+        {
+          "type": "OUTPUT_MATERIAL",
+          "name": "Material Output",
+          "image": null
+        },
+        {
+          "type": "TEX_IMAGE",
+          "name": "Image Texture",
+          "image": "snake_dorsal_basecolor.png"
+        },
+        {
+          "type": "TEX_IMAGE",
+          "name": "Image Texture.001",
+          "image": "snake_dorsal_roughness.png"
+        },
+        {
+          "type": "TEX_IMAGE",
+          "name": "Image Texture.002",
+          "image": "snake_dorsal_normal.png"
+        },
+        {
+          "type": "NORMAL_MAP",
+          "name": "Normal Map",
+          "image": null
+        }
+      ]
+    },
+    {
+      "name": "Head | graduated scales",
+      "nodes": [
+        {
+          "type": "BSDF_PRINCIPLED",
+          "name": "Principled BSDF",
+          "image": null
+        },
+        {
+          "type": "OUTPUT_MATERIAL",
+          "name": "Material Output",
+          "image": null
+        },
+        {
+          "type": "TEX_IMAGE",
+          "name": "Image Texture",
+          "image": "snake_head_surface_basecolor.png"
+        },
+        {
+          "type": "TEX_IMAGE",
+          "name": "Image Texture.001",
+          "image": "snake_head_surface_roughness.png"
+        },
+        {
+          "type": "TEX_IMAGE",
+          "name": "Image Texture.002",
+          "image": "snake_head_surface_normal.png"
+        },
+        {
+          "type": "NORMAL_MAP",
+          "name": "Normal Map",
+          "image": null
+        }
+      ]
+    },
+    {
+      "name": "Iris | radial amber fibres",
+      "nodes": [
+        {
+          "type": "BSDF_PRINCIPLED",
+          "name": "Principled BSDF",
+          "image": null
+        },
+        {
+          "type": "OUTPUT_MATERIAL",
+          "name": "Material Output",
+          "image": null
+        },
+        {
+          "type": "TEX_IMAGE",
+          "name": "Image Texture",
+          "image": "snake_iris_basecolor.png"
+        }
+      ]
+    },
+    {
+      "name": "Mouth and nostril recess",
+      "nodes": [
+        {
+          "type": "BSDF_PRINCIPLED",
+          "name": "Principled BSDF",
+          "image": null
+        },
+        {
+          "type": "OUTPUT_MATERIAL",
+          "name": "Material Output",
+          "image": null
+        }
+      ]
+    },
+    {
+      "name": "Tongue | muted rose",
+      "nodes": [
+        {
+          "type": "BSDF_PRINCIPLED",
+          "name": "Principled BSDF",
+          "image": null
+        },
+        {
+          "type": "OUTPUT_MATERIAL",
+          "name": "Material Output",
+          "image": null
+        }
+      ]
+    },
+    {
+      "name": "Ventral | head transition",
+      "nodes": [
+        {
+          "type": "BSDF_PRINCIPLED",
+          "name": "Principled BSDF",
+          "image": null
+        },
+        {
+          "type": "OUTPUT_MATERIAL",
+          "name": "Material Output",
+          "image": null
+        },
+        {
+          "type": "TEX_IMAGE",
+          "name": "Image Texture",
+          "image": "snake_head_ventral_basecolor.png"
+        },
+        {
+          "type": "TEX_IMAGE",
+          "name": "Image Texture.001",
+          "image": "snake_head_ventral_roughness.png"
+        },
+        {
+          "type": "TEX_IMAGE",
+          "name": "Image Texture.002",
+          "image": "snake_head_ventral_normal.png"
+        },
+        {
+          "type": "NORMAL_MAP",
+          "name": "Normal Map",
+          "image": null
+        }
+      ]
+    },
+    {
+      "name": "Ventral | warm scutes",
+      "nodes": [
+        {
+          "type": "BSDF_PRINCIPLED",
+          "name": "Principled BSDF",
+          "image": null
+        },
+        {
+          "type": "OUTPUT_MATERIAL",
+          "name": "Material Output",
+          "image": null
+        },
+        {
+          "type": "TEX_IMAGE",
+          "name": "Image Texture",
+          "image": "snake_ventral_basecolor.png"
+        },
+        {
+          "type": "TEX_IMAGE",
+          "name": "Image Texture.001",
+          "image": "snake_ventral_roughness.png"
+        },
+        {
+          "type": "TEX_IMAGE",
+          "name": "Image Texture.002",
+          "image": "snake_ventral_normal.png"
+        },
+        {
+          "type": "NORMAL_MAP",
+          "name": "Normal Map",
+          "image": null
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "name": "snake_dorsal_basecolor.png",
+      "size": [
+        2048,
+        1024
+      ],
+      "packed": true,
+      "path": "//..\\..\\Textures\\Snake\\snake_dorsal_basecolor.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "snake_dorsal_normal.png",
+      "size": [
+        2048,
+        1024
+      ],
+      "packed": true,
+      "path": "//..\\..\\Textures\\Snake\\snake_dorsal_normal.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "snake_dorsal_roughness.png",
+      "size": [
+        2048,
+        1024
+      ],
+      "packed": true,
+      "path": "//..\\..\\Textures\\Snake\\snake_dorsal_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "snake_head_surface_basecolor.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "path": "//..\\..\\Textures\\Snake\\snake_head_surface_basecolor.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "snake_head_surface_normal.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "path": "//..\\..\\Textures\\Snake\\snake_head_surface_normal.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "snake_head_surface_roughness.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "path": "//..\\..\\Textures\\Snake\\snake_head_surface_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "snake_head_ventral_basecolor.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "path": "//..\\..\\Textures\\Snake\\snake_head_ventral_basecolor.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "snake_head_ventral_normal.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "path": "//..\\..\\Textures\\Snake\\snake_head_ventral_normal.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "snake_head_ventral_roughness.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "path": "//..\\..\\Textures\\Snake\\snake_head_ventral_roughness.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "snake_iris_basecolor.png",
+      "size": [
+        512,
+        512
+      ],
+      "packed": true,
+      "path": "//..\\..\\Textures\\Snake\\snake_iris_basecolor.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "snake_ventral_basecolor.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "path": "//..\\..\\Textures\\Snake\\snake_ventral_basecolor.png",
+      "colorspace": "sRGB"
+    },
+    {
+      "name": "snake_ventral_normal.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "path": "//..\\..\\Textures\\Snake\\snake_ventral_normal.png",
+      "colorspace": "Non-Color"
+    },
+    {
+      "name": "snake_ventral_roughness.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "packed": true,
+      "path": "//..\\..\\Textures\\Snake\\snake_ventral_roughness.png",
+      "colorspace": "Non-Color"
+    }
+  ],
+  "actions": []
+}

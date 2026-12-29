@@ -1,0 +1,674 @@
+{
+  "blend": {
+    "version": "5.3.1",
+    "variants": [
+      {
+        "name": "01_Emerald",
+        "objects": 12,
+        "head_vertices": 10368,
+        "head_mesh_users": 1,
+        "head_materials": [
+          "01_Emerald | Head | graduated scales",
+          "01_Emerald | Ventral | head transition"
+        ]
+      },
+      {
+        "name": "02_Crimson",
+        "objects": 12,
+        "head_vertices": 10368,
+        "head_mesh_users": 1,
+        "head_materials": [
+          "02_Crimson | Head | graduated scales",
+          "02_Crimson | Ventral | head transition"
+        ]
+      },
+      {
+        "name": "03_Azure",
+        "objects": 12,
+        "head_vertices": 10368,
+        "head_mesh_users": 1,
+        "head_materials": [
+          "03_Azure | Head | graduated scales",
+          "03_Azure | Ventral | head transition"
+        ]
+      },
+      {
+        "name": "04_Golden",
+        "objects": 12,
+        "head_vertices": 10368,
+        "head_mesh_users": 1,
+        "head_materials": [
+          "04_Golden | Head | graduated scales",
+          "04_Golden | Ventral | head transition"
+        ]
+      },
+      {
+        "name": "05_Obsidian",
+        "objects": 12,
+        "head_vertices": 10368,
+        "head_mesh_users": 1,
+        "head_materials": [
+          "05_Obsidian | Head | graduated scales",
+          "05_Obsidian | Ventral | head transition"
+        ]
+      },
+      {
+        "name": "06_Ivory",
+        "objects": 12,
+        "head_vertices": 10368,
+        "head_mesh_users": 1,
+        "head_materials": [
+          "06_Ivory | Head | graduated scales",
+          "06_Ivory | Ventral | head transition"
+        ]
+      },
+      {
+        "name": "07_Violet",
+        "objects": 12,
+        "head_vertices": 10368,
+        "head_mesh_users": 1,
+        "head_materials": [
+          "07_Violet | Head | graduated scales",
+          "07_Violet | Ventral | head transition"
+        ]
+      },
+      {
+        "name": "08_Copper",
+        "objects": 12,
+        "head_vertices": 10368,
+        "head_mesh_users": 1,
+        "head_materials": [
+          "08_Copper | Head | graduated scales",
+          "08_Copper | Ventral | head transition"
+        ]
+      }
+    ],
+    "unpacked_images": []
+  },
+  "exports": [
+    {
+      "path": "GLB\\Snake_01_Emerald.glb",
+      "bytes": 9895720,
+      "mesh_count": 9,
+      "mesh_names": [
+        "Eye_Globe_0.34",
+        "Eye_Globe_2.8",
+        "Jaw_seam_1",
+        "Jaw_seam_-1",
+        "Snake_Curved_Preview",
+        "Snake_Head",
+        "Tongue_Fork_1",
+        "Tongue_Fork_-1",
+        "Tongue_Stem"
+      ],
+      "materials": 7,
+      "embedded_images": 13,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0,
+      "head_max_distance_to_source": 0.0
+    },
+    {
+      "path": "RuntimeTemplates\\Snake_01_Emerald\\head.glb",
+      "bytes": 3827784,
+      "mesh_count": 8,
+      "mesh_names": [
+        "Eye_Globe_0.34",
+        "Eye_Globe_2.8",
+        "Jaw_seam_1",
+        "Jaw_seam_-1",
+        "Snake_Head",
+        "Tongue_Fork_1",
+        "Tongue_Fork_-1",
+        "Tongue_Stem"
+      ],
+      "materials": 5,
+      "embedded_images": 7,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0,
+      "head_max_distance_to_source": 0.0
+    },
+    {
+      "path": "RuntimeTemplates\\Snake_01_Emerald\\body.glb",
+      "bytes": 5476360,
+      "mesh_count": 1,
+      "mesh_names": [
+        "Snake_Body_Section"
+      ],
+      "materials": 2,
+      "embedded_images": 6,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0
+    },
+    {
+      "path": "RuntimeTemplates\\Snake_01_Emerald\\tail.glb",
+      "bytes": 5511092,
+      "mesh_count": 1,
+      "mesh_names": [
+        "Snake_Tail"
+      ],
+      "materials": 2,
+      "embedded_images": 6,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0
+    },
+    {
+      "path": "GLB\\Snake_02_Crimson.glb",
+      "bytes": 9900588,
+      "mesh_count": 9,
+      "mesh_names": [
+        "Eye_Globe_0.34",
+        "Eye_Globe_2.8",
+        "Jaw_seam_1",
+        "Jaw_seam_-1",
+        "Snake_Curved_Preview",
+        "Snake_Head",
+        "Tongue_Fork_1",
+        "Tongue_Fork_-1",
+        "Tongue_Stem"
+      ],
+      "materials": 7,
+      "embedded_images": 13,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0,
+      "head_max_distance_to_source": 0.0
+    },
+    {
+      "path": "RuntimeTemplates\\Snake_02_Crimson\\head.glb",
+      "bytes": 3834124,
+      "mesh_count": 8,
+      "mesh_names": [
+        "Eye_Globe_0.34",
+        "Eye_Globe_2.8",
+        "Jaw_seam_1",
+        "Jaw_seam_-1",
+        "Snake_Head",
+        "Tongue_Fork_1",
+        "Tongue_Fork_-1",
+        "Tongue_Stem"
+      ],
+      "materials": 5,
+      "embedded_images": 7,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0,
+      "head_max_distance_to_source": 0.0
+    },
+    {
+      "path": "RuntimeTemplates\\Snake_02_Crimson\\body.glb",
+      "bytes": 5474888,
+      "mesh_count": 1,
+      "mesh_names": [
+        "Snake_Body_Section"
+      ],
+      "materials": 2,
+      "embedded_images": 6,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0
+    },
+    {
+      "path": "RuntimeTemplates\\Snake_02_Crimson\\tail.glb",
+      "bytes": 5509620,
+      "mesh_count": 1,
+      "mesh_names": [
+        "Snake_Tail"
+      ],
+      "materials": 2,
+      "embedded_images": 6,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0
+    },
+    {
+      "path": "GLB\\Snake_03_Azure.glb",
+      "bytes": 9947324,
+      "mesh_count": 9,
+      "mesh_names": [
+        "Eye_Globe_0.34",
+        "Eye_Globe_2.8",
+        "Jaw_seam_1",
+        "Jaw_seam_-1",
+        "Snake_Curved_Preview",
+        "Snake_Head",
+        "Tongue_Fork_1",
+        "Tongue_Fork_-1",
+        "Tongue_Stem"
+      ],
+      "materials": 7,
+      "embedded_images": 13,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0,
+      "head_max_distance_to_source": 0.0
+    },
+    {
+      "path": "RuntimeTemplates\\Snake_03_Azure\\head.glb",
+      "bytes": 3816656,
+      "mesh_count": 8,
+      "mesh_names": [
+        "Eye_Globe_0.34",
+        "Eye_Globe_2.8",
+        "Jaw_seam_1",
+        "Jaw_seam_-1",
+        "Snake_Head",
+        "Tongue_Fork_1",
+        "Tongue_Fork_-1",
+        "Tongue_Stem"
+      ],
+      "materials": 5,
+      "embedded_images": 7,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0,
+      "head_max_distance_to_source": 0.0
+    },
+    {
+      "path": "RuntimeTemplates\\Snake_03_Azure\\body.glb",
+      "bytes": 5539096,
+      "mesh_count": 1,
+      "mesh_names": [
+        "Snake_Body_Section"
+      ],
+      "materials": 2,
+      "embedded_images": 6,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0
+    },
+    {
+      "path": "RuntimeTemplates\\Snake_03_Azure\\tail.glb",
+      "bytes": 5573828,
+      "mesh_count": 1,
+      "mesh_names": [
+        "Snake_Tail"
+      ],
+      "materials": 2,
+      "embedded_images": 6,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0
+    },
+    {
+      "path": "GLB\\Snake_04_Golden.glb",
+      "bytes": 10219576,
+      "mesh_count": 9,
+      "mesh_names": [
+        "Eye_Globe_0.34",
+        "Eye_Globe_2.8",
+        "Jaw_seam_1",
+        "Jaw_seam_-1",
+        "Snake_Curved_Preview",
+        "Snake_Head",
+        "Tongue_Fork_1",
+        "Tongue_Fork_-1",
+        "Tongue_Stem"
+      ],
+      "materials": 7,
+      "embedded_images": 13,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0,
+      "head_max_distance_to_source": 0.0
+    },
+    {
+      "path": "RuntimeTemplates\\Snake_04_Golden\\head.glb",
+      "bytes": 3944900,
+      "mesh_count": 8,
+      "mesh_names": [
+        "Eye_Globe_0.34",
+        "Eye_Globe_2.8",
+        "Jaw_seam_1",
+        "Jaw_seam_-1",
+        "Snake_Head",
+        "Tongue_Fork_1",
+        "Tongue_Fork_-1",
+        "Tongue_Stem"
+      ],
+      "materials": 5,
+      "embedded_images": 7,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0,
+      "head_max_distance_to_source": 0.0
+    },
+    {
+      "path": "RuntimeTemplates\\Snake_04_Golden\\body.glb",
+      "bytes": 5683088,
+      "mesh_count": 1,
+      "mesh_names": [
+        "Snake_Body_Section"
+      ],
+      "materials": 2,
+      "embedded_images": 6,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0
+    },
+    {
+      "path": "RuntimeTemplates\\Snake_04_Golden\\tail.glb",
+      "bytes": 5717820,
+      "mesh_count": 1,
+      "mesh_names": [
+        "Snake_Tail"
+      ],
+      "materials": 2,
+      "embedded_images": 6,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0
+    },
+    {
+      "path": "GLB\\Snake_05_Obsidian.glb",
+      "bytes": 9496892,
+      "mesh_count": 9,
+      "mesh_names": [
+        "Eye_Globe_0.34",
+        "Eye_Globe_2.8",
+        "Jaw_seam_1",
+        "Jaw_seam_-1",
+        "Snake_Curved_Preview",
+        "Snake_Head",
+        "Tongue_Fork_1",
+        "Tongue_Fork_-1",
+        "Tongue_Stem"
+      ],
+      "materials": 7,
+      "embedded_images": 13,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0,
+      "head_max_distance_to_source": 0.0
+    },
+    {
+      "path": "RuntimeTemplates\\Snake_05_Obsidian\\head.glb",
+      "bytes": 3684252,
+      "mesh_count": 8,
+      "mesh_names": [
+        "Eye_Globe_0.34",
+        "Eye_Globe_2.8",
+        "Jaw_seam_1",
+        "Jaw_seam_-1",
+        "Snake_Head",
+        "Tongue_Fork_1",
+        "Tongue_Fork_-1",
+        "Tongue_Stem"
+      ],
+      "materials": 5,
+      "embedded_images": 7,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0,
+      "head_max_distance_to_source": 0.0
+    },
+    {
+      "path": "RuntimeTemplates\\Snake_05_Obsidian\\body.glb",
+      "bytes": 5221064,
+      "mesh_count": 1,
+      "mesh_names": [
+        "Snake_Body_Section"
+      ],
+      "materials": 2,
+      "embedded_images": 6,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0
+    },
+    {
+      "path": "RuntimeTemplates\\Snake_05_Obsidian\\tail.glb",
+      "bytes": 5255796,
+      "mesh_count": 1,
+      "mesh_names": [
+        "Snake_Tail"
+      ],
+      "materials": 2,
+      "embedded_images": 6,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0
+    },
+    {
+      "path": "GLB\\Snake_06_Ivory.glb",
+      "bytes": 10103820,
+      "mesh_count": 9,
+      "mesh_names": [
+        "Eye_Globe_0.34",
+        "Eye_Globe_2.8",
+        "Jaw_seam_1",
+        "Jaw_seam_-1",
+        "Snake_Curved_Preview",
+        "Snake_Head",
+        "Tongue_Fork_1",
+        "Tongue_Fork_-1",
+        "Tongue_Stem"
+      ],
+      "materials": 7,
+      "embedded_images": 13,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0,
+      "head_max_distance_to_source": 0.0
+    },
+    {
+      "path": "RuntimeTemplates\\Snake_06_Ivory\\head.glb",
+      "bytes": 3925696,
+      "mesh_count": 8,
+      "mesh_names": [
+        "Eye_Globe_0.34",
+        "Eye_Globe_2.8",
+        "Jaw_seam_1",
+        "Jaw_seam_-1",
+        "Snake_Head",
+        "Tongue_Fork_1",
+        "Tongue_Fork_-1",
+        "Tongue_Stem"
+      ],
+      "materials": 5,
+      "embedded_images": 7,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0,
+      "head_max_distance_to_source": 0.0
+    },
+    {
+      "path": "RuntimeTemplates\\Snake_06_Ivory\\body.glb",
+      "bytes": 5586540,
+      "mesh_count": 1,
+      "mesh_names": [
+        "Snake_Body_Section"
+      ],
+      "materials": 2,
+      "embedded_images": 6,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0
+    },
+    {
+      "path": "RuntimeTemplates\\Snake_06_Ivory\\tail.glb",
+      "bytes": 5621272,
+      "mesh_count": 1,
+      "mesh_names": [
+        "Snake_Tail"
+      ],
+      "materials": 2,
+      "embedded_images": 6,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0
+    },
+    {
+      "path": "GLB\\Snake_07_Violet.glb",
+      "bytes": 10091600,
+      "mesh_count": 9,
+      "mesh_names": [
+        "Eye_Globe_0.34",
+        "Eye_Globe_2.8",
+        "Jaw_seam_1",
+        "Jaw_seam_-1",
+        "Snake_Curved_Preview",
+        "Snake_Head",
+        "Tongue_Fork_1",
+        "Tongue_Fork_-1",
+        "Tongue_Stem"
+      ],
+      "materials": 7,
+      "embedded_images": 13,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0,
+      "head_max_distance_to_source": 0.0
+    },
+    {
+      "path": "RuntimeTemplates\\Snake_07_Violet\\head.glb",
+      "bytes": 3901288,
+      "mesh_count": 8,
+      "mesh_names": [
+        "Eye_Globe_0.34",
+        "Eye_Globe_2.8",
+        "Jaw_seam_1",
+        "Jaw_seam_-1",
+        "Snake_Head",
+        "Tongue_Fork_1",
+        "Tongue_Fork_-1",
+        "Tongue_Stem"
+      ],
+      "materials": 5,
+      "embedded_images": 7,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0,
+      "head_max_distance_to_source": 0.0
+    },
+    {
+      "path": "RuntimeTemplates\\Snake_07_Violet\\body.glb",
+      "bytes": 5598728,
+      "mesh_count": 1,
+      "mesh_names": [
+        "Snake_Body_Section"
+      ],
+      "materials": 2,
+      "embedded_images": 6,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0
+    },
+    {
+      "path": "RuntimeTemplates\\Snake_07_Violet\\tail.glb",
+      "bytes": 5633456,
+      "mesh_count": 1,
+      "mesh_names": [
+        "Snake_Tail"
+      ],
+      "materials": 2,
+      "embedded_images": 6,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0
+    },
+    {
+      "path": "GLB\\Snake_08_Copper.glb",
+      "bytes": 10285700,
+      "mesh_count": 9,
+      "mesh_names": [
+        "Eye_Globe_0.34",
+        "Eye_Globe_2.8",
+        "Jaw_seam_1",
+        "Jaw_seam_-1",
+        "Snake_Curved_Preview",
+        "Snake_Head",
+        "Tongue_Fork_1",
+        "Tongue_Fork_-1",
+        "Tongue_Stem"
+      ],
+      "materials": 7,
+      "embedded_images": 13,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0,
+      "head_max_distance_to_source": 0.0
+    },
+    {
+      "path": "RuntimeTemplates\\Snake_08_Copper\\head.glb",
+      "bytes": 3990636,
+      "mesh_count": 8,
+      "mesh_names": [
+        "Eye_Globe_0.34",
+        "Eye_Globe_2.8",
+        "Jaw_seam_1",
+        "Jaw_seam_-1",
+        "Snake_Head",
+        "Tongue_Fork_1",
+        "Tongue_Fork_-1",
+        "Tongue_Stem"
+      ],
+      "materials": 5,
+      "embedded_images": 7,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0,
+      "head_max_distance_to_source": 0.0
+    },
+    {
+      "path": "RuntimeTemplates\\Snake_08_Copper\\body.glb",
+      "bytes": 5703476,
+      "mesh_count": 1,
+      "mesh_names": [
+        "Snake_Body_Section"
+      ],
+      "materials": 2,
+      "embedded_images": 6,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0
+    },
+    {
+      "path": "RuntimeTemplates\\Snake_08_Copper\\tail.glb",
+      "bytes": 5738204,
+      "mesh_count": 1,
+      "mesh_names": [
+        "Snake_Tail"
+      ],
+      "materials": 2,
+      "embedded_images": 6,
+      "uv": true,
+      "reopened": true,
+      "skins": 0,
+      "animations": 0
+    }
+  ]
+}

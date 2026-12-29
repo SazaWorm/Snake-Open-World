@@ -8,6 +8,8 @@ uniform sampler2D body_normal : hint_normal, filter_linear_mipmap_anisotropic;
 uniform sampler2D body_rough : filter_linear_mipmap_anisotropic;
 uniform float head_depth = 0.2;
 uniform float body_depth = 0.3;
+uniform float head_metallic = 0.0;
+uniform float body_metallic = 0.0;
 uniform vec4 tint : source_color = vec4(1.0);
 varying float local_z;
 
@@ -24,4 +26,5 @@ void fragment() {
 	NORMAL_MAP = mix(texture(head_normal, UV).rgb, bn, blend);
 	NORMAL_MAP_DEPTH = mix(head_depth, body_depth, blend);
 	ROUGHNESS = mix(texture(head_rough, UV).g, texture(body_rough, body_uv).g, blend);
+	METALLIC = mix(head_metallic, body_metallic, blend);
 }

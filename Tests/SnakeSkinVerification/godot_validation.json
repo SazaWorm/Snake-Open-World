@@ -1,0 +1,477 @@
+{
+	"failures": 0,
+	"files": [
+		{
+			"color_surfaces": 6,
+			"meshes": [
+				"Eye_Globe_0_34",
+				"Eye_Globe_2_8",
+				"Jaw_seam_1",
+				"Jaw_seam_-1",
+				"Snake_Curved_Preview",
+				"Snake_Head",
+				"Tongue_Fork_1",
+				"Tongue_Fork_-1",
+				"Tongue_Stem"
+			],
+			"normal_surfaces": 4,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/GLB/Snake_01_Emerald.glb",
+			"rough_surfaces": 4,
+			"uv_surfaces": 11
+		},
+		{
+			"color_surfaces": 4,
+			"meshes": [
+				"Eye_Globe_0_34",
+				"Eye_Globe_2_8",
+				"Jaw_seam_1",
+				"Jaw_seam_-1",
+				"Snake_Head",
+				"Tongue_Fork_1",
+				"Tongue_Fork_-1",
+				"Tongue_Stem"
+			],
+			"normal_surfaces": 2,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/RuntimeTemplates/Snake_01_Emerald/head.glb",
+			"rough_surfaces": 2,
+			"uv_surfaces": 9
+		},
+		{
+			"color_surfaces": 2,
+			"meshes": [
+				"Snake_Body_Section"
+			],
+			"normal_surfaces": 2,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/RuntimeTemplates/Snake_01_Emerald/body.glb",
+			"rough_surfaces": 2,
+			"uv_surfaces": 2
+		},
+		{
+			"color_surfaces": 2,
+			"meshes": [
+				"Snake_Tail"
+			],
+			"normal_surfaces": 2,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/RuntimeTemplates/Snake_01_Emerald/tail.glb",
+			"rough_surfaces": 2,
+			"uv_surfaces": 2
+		},
+		{
+			"color_surfaces": 6,
+			"meshes": [
+				"Eye_Globe_0_34",
+				"Eye_Globe_2_8",
+				"Jaw_seam_1",
+				"Jaw_seam_-1",
+				"Snake_Curved_Preview",
+				"Snake_Head",
+				"Tongue_Fork_1",
+				"Tongue_Fork_-1",
+				"Tongue_Stem"
+			],
+			"normal_surfaces": 4,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/GLB/Snake_02_Crimson.glb",
+			"rough_surfaces": 4,
+			"uv_surfaces": 11
+		},
+		{
+			"color_surfaces": 4,
+			"meshes": [
+				"Eye_Globe_0_34",
+				"Eye_Globe_2_8",
+				"Jaw_seam_1",
+				"Jaw_seam_-1",
+				"Snake_Head",
+				"Tongue_Fork_1",
+				"Tongue_Fork_-1",
+				"Tongue_Stem"
+			],
+			"normal_surfaces": 2,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/RuntimeTemplates/Snake_02_Crimson/head.glb",
+			"rough_surfaces": 2,
+			"uv_surfaces": 9
+		},
+		{
+			"color_surfaces": 2,
+			"meshes": [
+				"Snake_Body_Section"
+			],
+			"normal_surfaces": 2,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/RuntimeTemplates/Snake_02_Crimson/body.glb",
+			"rough_surfaces": 2,
+			"uv_surfaces": 2
+		},
+		{
+			"color_surfaces": 2,
+			"meshes": [
+				"Snake_Tail"
+			],
+			"normal_surfaces": 2,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/RuntimeTemplates/Snake_02_Crimson/tail.glb",
+			"rough_surfaces": 2,
+			"uv_surfaces": 2
+		},
+		{
+			"color_surfaces": 6,
+			"meshes": [
+				"Eye_Globe_0_34",
+				"Eye_Globe_2_8",
+				"Jaw_seam_1",
+				"Jaw_seam_-1",
+				"Snake_Curved_Preview",
+				"Snake_Head",
+				"Tongue_Fork_1",
+				"Tongue_Fork_-1",
+				"Tongue_Stem"
+			],
+			"normal_surfaces": 4,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/GLB/Snake_03_Azure.glb",
+			"rough_surfaces": 4,
+			"uv_surfaces": 11
+		},
+		{
+			"color_surfaces": 4,
+			"meshes": [
+				"Eye_Globe_0_34",
+				"Eye_Globe_2_8",
+				"Jaw_seam_1",
+				"Jaw_seam_-1",
+				"Snake_Head",
+				"Tongue_Fork_1",
+				"Tongue_Fork_-1",
+				"Tongue_Stem"
+			],
+			"normal_surfaces": 2,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/RuntimeTemplates/Snake_03_Azure/head.glb",
+			"rough_surfaces": 2,
+			"uv_surfaces": 9
+		},
+		{
+			"color_surfaces": 2,
+			"meshes": [
+				"Snake_Body_Section"
+			],
+			"normal_surfaces": 2,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/RuntimeTemplates/Snake_03_Azure/body.glb",
+			"rough_surfaces": 2,
+			"uv_surfaces": 2
+		},
+		{
+			"color_surfaces": 2,
+			"meshes": [
+				"Snake_Tail"
+			],
+			"normal_surfaces": 2,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/RuntimeTemplates/Snake_03_Azure/tail.glb",
+			"rough_surfaces": 2,
+			"uv_surfaces": 2
+		},
+		{
+			"color_surfaces": 6,
+			"meshes": [
+				"Eye_Globe_0_34",
+				"Eye_Globe_2_8",
+				"Jaw_seam_1",
+				"Jaw_seam_-1",
+				"Snake_Curved_Preview",
+				"Snake_Head",
+				"Tongue_Fork_1",
+				"Tongue_Fork_-1",
+				"Tongue_Stem"
+			],
+			"normal_surfaces": 4,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/GLB/Snake_04_Golden.glb",
+			"rough_surfaces": 4,
+			"uv_surfaces": 11
+		},
+		{
+			"color_surfaces": 4,
+			"meshes": [
+				"Eye_Globe_0_34",
+				"Eye_Globe_2_8",
+				"Jaw_seam_1",
+				"Jaw_seam_-1",
+				"Snake_Head",
+				"Tongue_Fork_1",
+				"Tongue_Fork_-1",
+				"Tongue_Stem"
+			],
+			"normal_surfaces": 2,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/RuntimeTemplates/Snake_04_Golden/head.glb",
+			"rough_surfaces": 2,
+			"uv_surfaces": 9
+		},
+		{
+			"color_surfaces": 2,
+			"meshes": [
+				"Snake_Body_Section"
+			],
+			"normal_surfaces": 2,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/RuntimeTemplates/Snake_04_Golden/body.glb",
+			"rough_surfaces": 2,
+			"uv_surfaces": 2
+		},
+		{
+			"color_surfaces": 2,
+			"meshes": [
+				"Snake_Tail"
+			],
+			"normal_surfaces": 2,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/RuntimeTemplates/Snake_04_Golden/tail.glb",
+			"rough_surfaces": 2,
+			"uv_surfaces": 2
+		},
+		{
+			"color_surfaces": 6,
+			"meshes": [
+				"Eye_Globe_0_34",
+				"Eye_Globe_2_8",
+				"Jaw_seam_1",
+				"Jaw_seam_-1",
+				"Snake_Curved_Preview",
+				"Snake_Head",
+				"Tongue_Fork_1",
+				"Tongue_Fork_-1",
+				"Tongue_Stem"
+			],
+			"normal_surfaces": 4,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/GLB/Snake_05_Obsidian.glb",
+			"rough_surfaces": 4,
+			"uv_surfaces": 11
+		},
+		{
+			"color_surfaces": 4,
+			"meshes": [
+				"Eye_Globe_0_34",
+				"Eye_Globe_2_8",
+				"Jaw_seam_1",
+				"Jaw_seam_-1",
+				"Snake_Head",
+				"Tongue_Fork_1",
+				"Tongue_Fork_-1",
+				"Tongue_Stem"
+			],
+			"normal_surfaces": 2,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/RuntimeTemplates/Snake_05_Obsidian/head.glb",
+			"rough_surfaces": 2,
+			"uv_surfaces": 9
+		},
+		{
+			"color_surfaces": 2,
+			"meshes": [
+				"Snake_Body_Section"
+			],
+			"normal_surfaces": 2,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/RuntimeTemplates/Snake_05_Obsidian/body.glb",
+			"rough_surfaces": 2,
+			"uv_surfaces": 2
+		},
+		{
+			"color_surfaces": 2,
+			"meshes": [
+				"Snake_Tail"
+			],
+			"normal_surfaces": 2,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/RuntimeTemplates/Snake_05_Obsidian/tail.glb",
+			"rough_surfaces": 2,
+			"uv_surfaces": 2
+		},
+		{
+			"color_surfaces": 6,
+			"meshes": [
+				"Eye_Globe_0_34",
+				"Eye_Globe_2_8",
+				"Jaw_seam_1",
+				"Jaw_seam_-1",
+				"Snake_Curved_Preview",
+				"Snake_Head",
+				"Tongue_Fork_1",
+				"Tongue_Fork_-1",
+				"Tongue_Stem"
+			],
+			"normal_surfaces": 4,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/GLB/Snake_06_Ivory.glb",
+			"rough_surfaces": 4,
+			"uv_surfaces": 11
+		},
+		{
+			"color_surfaces": 4,
+			"meshes": [
+				"Eye_Globe_0_34",
+				"Eye_Globe_2_8",
+				"Jaw_seam_1",
+				"Jaw_seam_-1",
+				"Snake_Head",
+				"Tongue_Fork_1",
+				"Tongue_Fork_-1",
+				"Tongue_Stem"
+			],
+			"normal_surfaces": 2,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/RuntimeTemplates/Snake_06_Ivory/head.glb",
+			"rough_surfaces": 2,
+			"uv_surfaces": 9
+		},
+		{
+			"color_surfaces": 2,
+			"meshes": [
+				"Snake_Body_Section"
+			],
+			"normal_surfaces": 2,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/RuntimeTemplates/Snake_06_Ivory/body.glb",
+			"rough_surfaces": 2,
+			"uv_surfaces": 2
+		},
+		{
+			"color_surfaces": 2,
+			"meshes": [
+				"Snake_Tail"
+			],
+			"normal_surfaces": 2,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/RuntimeTemplates/Snake_06_Ivory/tail.glb",
+			"rough_surfaces": 2,
+			"uv_surfaces": 2
+		},
+		{
+			"color_surfaces": 6,
+			"meshes": [
+				"Eye_Globe_0_34",
+				"Eye_Globe_2_8",
+				"Jaw_seam_1",
+				"Jaw_seam_-1",
+				"Snake_Curved_Preview",
+				"Snake_Head",
+				"Tongue_Fork_1",
+				"Tongue_Fork_-1",
+				"Tongue_Stem"
+			],
+			"normal_surfaces": 4,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/GLB/Snake_07_Violet.glb",
+			"rough_surfaces": 4,
+			"uv_surfaces": 11
+		},
+		{
+			"color_surfaces": 4,
+			"meshes": [
+				"Eye_Globe_0_34",
+				"Eye_Globe_2_8",
+				"Jaw_seam_1",
+				"Jaw_seam_-1",
+				"Snake_Head",
+				"Tongue_Fork_1",
+				"Tongue_Fork_-1",
+				"Tongue_Stem"
+			],
+			"normal_surfaces": 2,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/RuntimeTemplates/Snake_07_Violet/head.glb",
+			"rough_surfaces": 2,
+			"uv_surfaces": 9
+		},
+		{
+			"color_surfaces": 2,
+			"meshes": [
+				"Snake_Body_Section"
+			],
+			"normal_surfaces": 2,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/RuntimeTemplates/Snake_07_Violet/body.glb",
+			"rough_surfaces": 2,
+			"uv_surfaces": 2
+		},
+		{
+			"color_surfaces": 2,
+			"meshes": [
+				"Snake_Tail"
+			],
+			"normal_surfaces": 2,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/RuntimeTemplates/Snake_07_Violet/tail.glb",
+			"rough_surfaces": 2,
+			"uv_surfaces": 2
+		},
+		{
+			"color_surfaces": 6,
+			"meshes": [
+				"Eye_Globe_0_34",
+				"Eye_Globe_2_8",
+				"Jaw_seam_1",
+				"Jaw_seam_-1",
+				"Snake_Curved_Preview",
+				"Snake_Head",
+				"Tongue_Fork_1",
+				"Tongue_Fork_-1",
+				"Tongue_Stem"
+			],
+			"normal_surfaces": 4,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/GLB/Snake_08_Copper.glb",
+			"rough_surfaces": 4,
+			"uv_surfaces": 11
+		},
+		{
+			"color_surfaces": 4,
+			"meshes": [
+				"Eye_Globe_0_34",
+				"Eye_Globe_2_8",
+				"Jaw_seam_1",
+				"Jaw_seam_-1",
+				"Snake_Head",
+				"Tongue_Fork_1",
+				"Tongue_Fork_-1",
+				"Tongue_Stem"
+			],
+			"normal_surfaces": 2,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/RuntimeTemplates/Snake_08_Copper/head.glb",
+			"rough_surfaces": 2,
+			"uv_surfaces": 9
+		},
+		{
+			"color_surfaces": 2,
+			"meshes": [
+				"Snake_Body_Section"
+			],
+			"normal_surfaces": 2,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/RuntimeTemplates/Snake_08_Copper/body.glb",
+			"rough_surfaces": 2,
+			"uv_surfaces": 2
+		},
+		{
+			"color_surfaces": 2,
+			"meshes": [
+				"Snake_Tail"
+			],
+			"normal_surfaces": 2,
+			"ok": true,
+			"path": "C:/Users/203/Documents/SnakeNPCVariants_20261228_105948/RuntimeTemplates/Snake_08_Copper/tail.glb",
+			"rough_surfaces": 2,
+			"uv_surfaces": 2
+		}
+	]
+}

@@ -1,0 +1,17 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+D3D12 12_0 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2060 SUPER
+
+SKIN_CAPTURE 01_all_eight_godot OK (1280, 800)
+SKIN_RENDER_BENCH {"active_npcs_max":3,"active_npcs_min":3,"fps":60.0368826582464,"frames":180,"scene":"3 autonomous NPC + world","seconds":2.998157,"static_bytes":239373615.0,"video_bytes":501116928.0}
+SKIN_RENDER_BENCH {"active_npcs_max":8,"active_npcs_min":7,"fps":60.1438440269645,"frames":180,"scene":"8 autonomous NPC + world","seconds":2.992825,"static_bytes":240666627.0,"video_bytes":540307456.0}
+SKIN_CAPTURE player_emerald OK (1280, 800)
+SKIN_CAPTURE player_crimson OK (1280, 800)
+SKIN_CAPTURE player_azure OK (1280, 800)
+SKIN_CAPTURE player_golden OK (1280, 800)
+SKIN_CAPTURE player_obsidian OK (1280, 800)
+SKIN_CAPTURE player_ivory OK (1280, 800)
+SKIN_CAPTURE player_violet OK (1280, 800)
+SKIN_CAPTURE player_copper OK (1280, 800)
+SKIN_CAPTURE 02_skin_settings OK (1280, 800)
+SKIN_CAPTURE 03_npcs_in_world OK (1280, 800)
+SKIN_VISUAL_AUDIT complete, clear area=true

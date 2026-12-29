@@ -1,0 +1,57 @@
+{
+  "snake_head.glb": {
+    "imported_objects": [
+      "Eye_Globe_0.001",
+      "Eye_Globe_2.001",
+      "Jaw_seam_-1.001",
+      "Jaw_seam_1.001",
+      "Snake_Head.001",
+      "Tongue_Fork_-1.001",
+      "Tongue_Fork_1.001",
+      "Tongue_Stem.001"
+    ],
+    "vertices": 10739,
+    "source_vertices": 10368,
+    "mean_nearest_distance": 0.0,
+    "max_nearest_distance": 0.0,
+    "uv_layers": [
+      "UVMap"
+    ],
+    "materials": [
+      "Head | graduated scales.001",
+      "Ventral | head transition.001"
+    ]
+  },
+  "snake_body_runtime.glb": {
+    "imported_objects": [
+      "Snake_Body_Section.001"
+    ],
+    "vertices": 315,
+    "source_vertices": 3136,
+    "mean_nearest_distance": 0.0,
+    "max_nearest_distance": 0.0,
+    "uv_layers": [
+      "UVMap"
+    ],
+    "materials": [
+      "Dorsal | umber and gold.001",
+      "Ventral | warm scutes.001"
+    ]
+  },
+  "snake_tail_runtime.glb": {
+    "imported_objects": [
+      "Snake_Tail.001"
+    ],
+    "vertices": 907,
+    "source_vertices": 4160,
+    "mean_nearest_distance": 0.0052582147092760725,
+    "max_nearest_distance": 0.009035952389240265,
+    "uv_layers": [
+      "UVMap"
+    ],
+    "materials": [
+      "Dorsal | umber and gold.002",
+      "Ventral | warm scutes.002"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+OK: Main menu pauses world
+OK: Settings opens
+OK: Volume setting applied
+OK: Settings returns to menu
+OK: Settings saved
+OK: Start shows HUD
+OK: Pause menu
+OK: Settings returns to pause
+OK: Six hostile creatures spawned
+OK: Contact reduces length
+OK: Contact cooldown
+OK: Repeated contact is ignored
+Failures: 0

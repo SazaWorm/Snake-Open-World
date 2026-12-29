@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://cj3xo7mqejyxe"
+
+[deps]
+
+files=["res://Tests/SnakeSkinIntegrationFiles.Path.translation", "res://Tests/SnakeSkinIntegrationFiles.Bytes.translation", "res://Tests/SnakeSkinIntegrationFiles.SHA256.translation"]
+
+source_file="res://Tests/SnakeSkinIntegrationFiles.csv"
+dest_files=["res://Tests/SnakeSkinIntegrationFiles.Path.translation", "res://Tests/SnakeSkinIntegrationFiles.Bytes.translation", "res://Tests/SnakeSkinIntegrationFiles.SHA256.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

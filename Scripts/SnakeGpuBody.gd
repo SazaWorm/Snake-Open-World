@@ -35,6 +35,40 @@ func set_tint(color: Color) -> void:
 	for mat in _shader_mats:
 		mat.set_shader_parameter("tint", tint)
 
+func set_skin_materials(materials: Array) -> void:
+	for i in range(mini(_shader_mats.size(), materials.size())):
+		var source := materials[i] as StandardMaterial3D
+		if source == null:
+			continue
+		var mat := _shader_mats[i]
+		mat.set_shader_parameter("skin_color", source.albedo_texture)
+		mat.set_shader_parameter("skin_normal", source.normal_texture)
+		mat.set_shader_parameter("skin_roughness", source.roughness_texture)
+		mat.set_shader_parameter("normal_depth", source.normal_scale)
+		mat.set_shader_parameter("skin_metallic", source.metallic)
+		mat.set_shader_parameter("tint", Color.WHITE)
+
+func set_skin_geometry(skin: Dictionary) -> void:
+	var body: Mesh = skin.body_mesh
+	var tail: Mesh = skin.tail_mesh
+	if body == _body_mesh and tail == _tail_mesh:
+		return
+	_body_mesh = body
+	_tail_mesh = tail
+	_source_arrays.clear()
+	for source in [_body_mesh, _tail_mesh]:
+		var surfaces := []
+		for surface in range(source.get_surface_count()):
+			surfaces.append(source.surface_get_arrays(surface))
+		_source_arrays[source.get_instance_id()] = surfaces
+	_module_count = -1
+	if not _trail.is_empty():
+		_rebuild()
+
+func set_cross_section_scale(value: Vector2) -> void:
+	for mat in _shader_mats:
+		mat.set_shader_parameter("cross_section_scale", value)
+
 func set_breath(value: float) -> void:
 	super.set_breath(value)
 	for mat in _shader_mats:
@@ -79,7 +113,7 @@ func _rebuild() -> void:
 	var frames := _frames()
 	collision_frames = frames
 	collision_revision += 1
-	var width := 1024
+	var width := mini(1024, maxi(2, ceili(float(frames.size()) / 16.0) * 16))
 	var height := ceili(float(frames.size()) / width) * 3
 	var values := PackedFloat32Array()
 	values.resize(width * height * 4)

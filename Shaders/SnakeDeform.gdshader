@@ -8,6 +8,8 @@ uniform sampler2D skin_normal : hint_normal, filter_linear_mipmap_anisotropic;
 uniform sampler2D skin_roughness : filter_linear_mipmap_anisotropic;
 uniform vec4 tint : source_color = vec4(1.0);
 uniform float normal_depth = 0.3;
+uniform float skin_metallic = 0.0;
+uniform vec2 cross_section_scale = vec2(1.0);
 uniform float body_length = 0.0;
 uniform float last_start = 0.0;
 uniform float last_scale = 1.0;
@@ -64,7 +66,7 @@ void vertex() {
 	float envelope = sin(PI * clamp(d / total_length, 0.0, 1.0));
 	float expansion = 1.0 + 0.012 * breath * envelope * envelope;
 	expansion *= mix(0.97, 1.0, smoothstep(0.0, 0.15, d));
-	VERTEX = p + r * VERTEX.x * expansion + u * VERTEX.y * expansion;
+	VERTEX = p + r * VERTEX.x * expansion * cross_section_scale.x + u * VERTEX.y * expansion * cross_section_scale.y;
 	NORMAL = normalize(basis * NORMAL);
 	TANGENT = normalize(basis * TANGENT);
 	BINORMAL = normalize(basis * BINORMAL);
@@ -76,5 +78,5 @@ void fragment() {
 	NORMAL_MAP = texture(skin_normal, UV).rgb;
 	NORMAL_MAP_DEPTH = normal_depth;
 	ROUGHNESS = texture(skin_roughness, UV).g;
-	METALLIC = 0.0;
+	METALLIC = skin_metallic;
 }
